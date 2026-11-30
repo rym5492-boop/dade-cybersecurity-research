@@ -117,10 +117,10 @@ differed from the recorded ones only in line endings (section 1).
 | Scripts r07, r08, r12 (CIC files) | the author | author's computer (library versions not recorded) |
 | Expert and practitioner data collection, form content, consent | the author | form service |
 | Building the online forms and closing them on 25 October 2026 (with read access to the form account, which holds the named responses) | AI assistant, at the author's request | form service, through a connector |
-| Second revision r17–r24 and the clean-room re-run above (30 October 2026) | AI assistant | cloud workspace |
-| Manuscript figures and related-work coverage search (`src/05_manuscript`, 30 October 2026) | AI assistant | cloud workspace |
+| Second revision r17–r24 and the clean-room re-run above (30 October 2026) | AI assistant, on the author's instructions | cloud workspace |
+| Manuscript figures and related-work coverage search (`src/05_manuscript`, 30 October 2026) | AI assistant, on the author's instructions | cloud workspace |
 | Independent re-run of every analysis script r01–r22, including r07, r08, r12 and r22 (31 October 2026) | the author, with `reproduce.py` | author's computer; report in `results/reproduction/20261031_153220/` |
-| Scripts r25 and r26, `compare_outputs.py`, `hash_line_endings.py` and the content comparison of the author's re-run (31 October 2026) | AI assistant | cloud workspace |
+| Scripts r25 and r26, `compare_outputs.py`, `hash_line_endings.py` and the content comparison of the author's re-run (31 October 2026) | AI assistant, on the author's instructions | cloud workspace |
 | Independent re-run of r25 and r26 (31 October 2026, 18:38) | the author, with `reproduce.py --only=...` | author's computer; report in `results/reproduction/20261031_183833/`, committed from his account (6fa0142); both outputs identical |
 | Reading the submission times of the October AHP revisions and of the experts' scenario labels from the form service (read only; names not recorded), and `data/label_submission_times.csv` with `label_timing.py` (4 November 2026) | AI assistant, at the author's request | form service through a connector; cloud workspace |
 | `ahp_min_changes.py`, the fewest changes E5's September answers needed (4 November 2026) | AI assistant, at the author's request | cloud workspace |
