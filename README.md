@@ -1,8 +1,10 @@
 # DADE: code, data and results (second revision, 30 October to 1 November 2026)
 
 Code and results for the journal manuscript **"From Intrusion Detection to Business Continuity: A Context-Aware Decision Framework for Cyber Incident Prioritization"** (Khalid Khadhear Alenezi and Mohamed Ayari, Northern Border University) and for the MSc thesis
-on the same study. In the manuscript DADE is used only as the name of the decision rule; the thesis (Section 1.6) defines the
-narrow senses in which the rule is called dynamic and adaptive.
+on the same study. In the manuscript and the thesis, DADE (dynamic adaptive decision engine) names the decision rule; both define the
+narrow senses in which the rule is called dynamic and adaptive. Table, figure and section numbers in the records
+below refer to the manuscript version current when each record was written; `src/04_revision/README.md` maps
+the current version.
 
 **Every number in the manuscript comes from the analysis scripts in `src/04_revision` (r01 to r22, r25,
 r26; r23 writes the provenance manifest and r24 draws figures) and

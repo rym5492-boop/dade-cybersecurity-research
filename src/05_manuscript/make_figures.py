@@ -1,4 +1,5 @@
-"""Figures of the revised IJCIP manuscript (30 October 2026).
+"""Figures of the journal manuscript (first written 30 October 2026; figure numbers below are those of the
+manuscript version of 4 November 2026, mapped to the current version in src/04_revision/README.md).
 
 Reads only stored result files in results/revision (never writes there) and computes nothing new. Style
 follows src/04_revision/r24_figures_revision2.py (DejaVu Sans, no text below 7 pt, 7.2 in wide, 600 dpi PNG

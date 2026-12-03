@@ -1,7 +1,7 @@
 """Supplementary material (Tables S1 to S10, with parts a to e) generated from the stored result files only.
 
 Every number is read from repo_filtered/results/revision/*.json, from results/ahp_weights_results.json (September
-AHP answers, earlier analysis) or from the coverage-search files in results/manuscript; values are rounded half up, once (from counts where the counts are stored; a stored value exactly halfway at the printed precision is printed at its stored precision). Output: paper2/supplementary/Alenezi_IJCIP_Supplementary.docx
+AHP answers, earlier analysis) or from the coverage-search files in results/manuscript; values are rounded half up, once (from counts where the counts are stored; a stored value exactly halfway at the printed precision is printed at its stored precision). Output: paper2/supplementary/Alenezi_Supplementary.docx
 """
 import csv
 import json
@@ -20,7 +20,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[2]          # repository root (script in src/05_manuscript)
 RES = ROOT / "results" / "revision"
 MAN = ROOT / "results" / "manuscript"
-OUTFILE = Path(sys.argv[1]) if len(sys.argv) > 1 else MAN / "Alenezi_IJCIP_Supplementary.docx"
+OUTFILE = Path(sys.argv[1]) if len(sys.argv) > 1 else MAN / "Alenezi_Supplementary.docx"
 J = lambda n: json.load(open(RES / n))
 
 

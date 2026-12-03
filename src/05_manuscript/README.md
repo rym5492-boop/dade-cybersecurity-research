@@ -1,7 +1,8 @@
 # Manuscript scripts (30 October 2026)
 
-Scripts that produce the figures and the related-work coverage records of the IJCIP manuscript. They read
-stored result files and compute no new result.
+Scripts that produce the figures and the related-work coverage records of the journal manuscript. They read
+stored result files and compute no new result. Figure numbers below are those of the manuscript version of
+4 November 2026; `src/04_revision/README.md` maps them to the current version.
 
 | Script | Output |
 | --- | --- |

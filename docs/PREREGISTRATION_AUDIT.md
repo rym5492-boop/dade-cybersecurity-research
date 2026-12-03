@@ -58,4 +58,4 @@ only on scenarios or raters not used to tune them.
 The commit message "Withdraw E3 exclusion; follow pre-registered rule" (public 1a775e0, original 9fc42c2) overstates the
 record: the rule that revised AHP answers replace the originals was reported by the first author as set before any
 revision arrived, but it was first written into the repository on 20 and 21 October 2026. The data file's
-`revision_log.rule` now says so, as the manuscript (Section 4.5) does.
+`revision_log.rule` now says so, as the manuscript does (in its section on the expert judgments).

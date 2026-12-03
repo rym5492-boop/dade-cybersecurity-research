@@ -53,6 +53,27 @@ Data integrity: the UNSW-NB15 files used to produce `results/revision` have the 
 
 ## Where each number of the manuscript comes from
 
+### Current manuscript version (3 December 2026)
+
+| Manuscript item | Script | Output file |
+| --- | --- | --- |
+| Section 2 (coverage search of the related work) | `src/05_manuscript/crossref_coverage_search.py`, `coverage_screening.py` | `results/manuscript/` |
+| Table 1 (decision inputs, normalization, group weights) | r06; normalizations in `common.py` | r06_ahp_robustness.json |
+| Table 2 (hypothetical service profiles) | r09 | r09_scenarios.csv |
+| Section 3.5 (protocol chronology, planned and exploratory analyses) | none | `docs/PREREGISTRATION_AUDIT.md` |
+| Table 3, Figure 2 (decision quality against 120 expert labels; DADE minus each baseline) | r10 (stage 2); escalation rates r19; other cost matrices and two-way bootstrap r25 | r10_stage2.json, r19_ablation_and_paired.json, r25_decision_sensitivity.json |
+| Section 4.1 (consensus errors, criticality, attainable levels) | r19, r16 | r19_ablation_and_paired.json, r16_level_bounds.json |
+| Table 4, Figure 3 (thresholds on held-out scenarios; external practitioners) | r18; external panel r13, r14 | r18_threshold_study.json, r18_locked_thresholds.json, r18_tradeoff_curves.csv, r13_external_panel.json, r14_final_checks.json |
+| Section 4.2 (practitioner agreement, panel comparison) | r13, r14, r21 | r13_external_panel.json, r14_final_checks.json, r21_panel_audit.json |
+| Figure 4, Figure 5, Section 4.3 (ablations, weights, uncertainty propagation, label audit, leakage audit) | r19, r06, r20, r21, r04 | r19_ablation_and_paired.json, r06_ahp_robustness.json, r20_error_propagation.json, r21_panel_audit.json, r04_ablation_leakage_audit.json |
+| Section 4.4 (official splits, duplicates, TTL features, predicted category, unseen families) | r05, r01, r11, r26, r03, r08 | r05_nslkdd.json, r01_unsw_detection.json, r11_unsw_duplicates.json, r26_ttl_and_label_conflicts.json, r03_attack_category.json, r08_cicids2017_holdout_v2.json |
+| Figure 6 (transfer between datasets) | r07, r22 | r07_cross_dataset_v2.json, r22_cross_dataset_audit.json |
+| Figure 7, Section 4.4 (calibration and base rate) | r02, r17, r25 | r02_calibration.json, r17_base_rate_thresholds.json, r25_decision_sensitivity.json |
+
+In this version, Figures 1 to 5 are figures 1 to 5 of `results/manuscript/figures/`, and Figures 6 and 7 are its figures 7 and 8; its figure 6 (error propagation) is not used.
+
+### Manuscript version of 4 November 2026
+
 The table follows the numbering of the manuscript version of 4 November 2026. The map for the version of
 24 October 2026 is in the archived release (commit 310b029). Files are in `results/revision/` unless a path is given.
 
