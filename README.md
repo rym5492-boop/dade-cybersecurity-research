@@ -20,7 +20,10 @@ the revision (see "What changed").
 
 ## Forms, licences and citation
 
-Archived versions on Zenodo: all versions https://doi.org/10.5281/zenodo.23856794 (this DOI always resolves to the latest); v2.0-revision2 (commit 310b029) https://doi.org/10.5281/zenodo.23856795; v2.1-revision3 (commit 3ee2b2e) https://doi.org/10.5281/zenodo.24472918; v2.1.1 (supplementary builder and metadata corrections of 23 November 2026, no result changed); v2.1.2 (documentation of 3 December 2026: journal-neutral wording and a map of the current manuscript version, no result changed) is the version cited by the manuscript.
+From release v2.2.0 the individual coded expert data are withheld pending the ethics determination; see
+`data/README.md` for what this release holds and which scripts cannot be rerun from it.
+
+Archived versions on Zenodo: all versions https://doi.org/10.5281/zenodo.23856794 (this DOI always resolves to the latest); v2.0-revision2 (commit 310b029; listed on Zenodo under the version label "revision-2") https://doi.org/10.5281/zenodo.23856795; v2.1-revision3 (commit 3ee2b2e) https://doi.org/10.5281/zenodo.24472918; v2.1.1 (commit bfd4624; supplementary builder, figure files and metadata of 23 November 2026, no result changed) https://doi.org/10.5281/zenodo.24481359; v2.1.2 (commit c09ee8a; documentation of 3 December 2026: journal-neutral wording and a map of the current manuscript version, no result changed) https://doi.org/10.5281/zenodo.24789554 is the version cited by the manuscript and the version that accompanies the MSc thesis.
 
 The full text of every expert judgment form and consent statement (Arabic original with English
 translation, thesis Appendix F) is in `docs/forms/`. Code under `src/` is under the MIT licence (`LICENSE`);
@@ -29,6 +32,8 @@ and keep their providers' terms. Citation metadata are in `CITATION.cff` and `.z
 archived release with a DOI are in `docs/ZENODO_DEPOSIT.md`.
 
 ## Data (download and place in `data/` or the repository root)
+
+Step-by-step instructions, file sizes and hashes, the environment and the run commands: `docs/DATA_SETUP.md`.
 
 | Dataset | Official source | Files used | Rows |
 | --- | --- | --- | --- |
@@ -40,18 +45,101 @@ archived release with a DOI are in `docs/ZENODO_DEPOSIT.md`.
 Binary label: NSL-KDD attack = label not `normal`; UNSW-NB15 `label` = 1; CICIDS2017 `Attack Type` not
 `Normal Traffic`; CICIoT2023 `MappedLabel` not `Benign`. Identifier and label columns are never used as features.
 
+Notes on the two third-party CIC files (checked 4 December 2026): the cleaned CICIDS2017 file is released on Kaggle
+under CC0. According to its provider's notebook (github.com/anacletu/ml-intrusion-detection-cicids2017), the provider
+merged the release files; removed duplicate rows, identical and single-valued columns, and rows with missing or
+infinite values; grouped the labels into normal traffic and six attack families and removed the Heartbleed and
+Infiltration records; dropped five columns nearly perfectly correlated with others; and finally dropped eight columns
+that ranked lowest in a Kruskal-Wallis test and a Random Forest importance analysis run with the labels of the whole
+file. These eight columns were therefore chosen with the labels of the Bots and Brute Force families that r08
+withholds. r27 (added 4 December 2026; run locally on the eight files of the official MachineLearningCSV.zip, MD5
+4f83860afbf29cac8163854095bf6cf7, as published by the CIC) merges the files in the provider's order; with the
+provider's row treatment its 52 columns are identical to the cleaned file value by value (float32), and seed 42
+reproduces every stored value of r08. It then runs r08 with these 52 columns, with the eight label-ranked columns
+restored (60), and with all 78 columns, each with seed 42 and seeds 1 to 9 for the sample and the splits. On the
+withheld families, with 52 columns: recall at 0.5 at most 0.3%; ROC-AUC 0.890 to 0.964 (median 0.947); recall at
+the validation thresholds for 1% / 5% false-positive rates 5.9% to 50.2% (median 22.7%) / 44.0% to 87.2% (median
+79.1%). The seed of r08 gave the highest recall at 1% and the highest ROC-AUC of the ten. Under the rule fixed before
+the run (same sign in at least 9 of 10 seeds, compared seed by seed), restoring the eight columns gave no consistent
+difference at 1% and a small consistent increase at 5% (9 of 10 seeds; median +0.3 points), and all 78 columns gave
+no consistent difference. There was thus no sign that the label-based selection favoured r08, although with ten
+seeds only a difference present in nearly every seed could be shown. A first version (result
+`r27_cicids2017_official_holdout_run1.json`) merged the files alphabetically, which changed the sample, and was
+replaced. r27 is not part of reproduce.py. The CICIoT2023 subsample (Kaggle page "Modified CICIoT2023 for AI
+Cybersecurity") is released under CC BY-SA 4.0; its page refers to its preprocessing only as "[balancing, smoothing,
+etc.]" and does not describe it. Its
+Recon, Spoofing, Web-based and Brute Force row counts equal the totals that the dataset paper gives for these categories; how the benign, DDoS, DoS and
+Mirai rows were cut to 500,000 is not described. CICIoT2023 records summarize fixed windows of 10 packets (100 for some
+attacks) by their means (dataset paper, Section 4), and its `flow_duration` has no documented unit: r07 reads it as
+seconds (`CICIOT_DURATION_TO_SECONDS = 1.0`). Read as seconds, its 95th-percentile durations are close to those of
+CICIDS2017, but read as milliseconds its median benign duration is close to those of CICIDS2017 and UNSW-NB15 (r22), so
+milliseconds cannot be ruled out; r22 reports the transfer results, and since 5 December 2026 the targets' own
+scores, with it read as milliseconds or microseconds. The authors' extraction code and the timestamps behind the IAT
+column support seconds without proving it (`docs/CICIOT2023_DURATION_UNIT.md`).
+
+Terms of use (as stated by the providers, read 4 December 2026; thesis Table A.1): the four datasets are publicly
+available from their providers, but not all under open licences. The CIC allows its datasets (NSL-KDD, CICIDS2017,
+CICIoT2023) to be redistributed, republished and mirrored in any form, provided any use cites the dataset and its
+paper. UNSW-NB15 is free for academic research; its project page says commercial use should be agreed by the authors,
+whereas its UNSWorks record (https://unsworks.unsw.edu.au/items/4dc0e35c-6196-4c9d-945a-c50b981e5955) says commercial
+use is strictly prohibited; five papers must be cited. Of the two Kaggle files, the cleaned CICIDS2017 file is
+released under CC0 and the CICIoT2023 subsample under CC BY-SA 4.0. This study used all four for academic research
+only. The dataset files are not in this repository. Because the UNSW-NB15 terms do not mention redistribution, from the
+release after v2.1.2 on the result files no longer hold the UNSW-NB15 labels of the 82,332 test flows that the three
+model-score files kept beside the scores (`r01_test_scores.npz`, `r03_test_predicted_severity.npz`,
+`r17_test_isotonic_scores.npz` and their copies under `results/reproduction/`), nor those of the 200-flow sample of
+the earlier analysis (`results/ablation_sample.csv`, where the label columns and the four columns computed from the
+true severity are left empty; and the five illustrative examples in `results/cross_sector_results.json`, removed
+because their scores add the true severity and the way they were chosen tells something about the other flows;
+release v2.1.2 keeps them). `python src/04_revision/unsw_labels.py restore` puts the arrays back from your own copy
+of `UNSW_NB15_testing-set.csv` after checking them against `results/unsw_labels_manifest.json` (the arrays are
+byte-identical to those of release v2.1.2); `reproduce.py` does this itself, and `unsw_labels.py strip` removes them
+again. `python src/02_dade_engine/01_ablation_study.py` rewrites `results/ablation_sample.csv` byte for byte (it also
+rewrites `results/ablation_results.json`, whose weights then differ in the last digit; restore it with `git checkout
+results/ablation_results.json`). The
+copies in the folders of the earlier re-runs under `results/reproduction/` are therefore no longer the unedited
+files; release v2.1.2 holds those. From v2.2.0 the true categories of the 30 test flows on which
+the expert scenarios are built (`r09_scenarios.csv`, `r10_decisions_stage1.csv`, `r10_stage2.json`,
+`r21_panel_audit.json`, their copies under `results/reproduction/` and the console logs of r09; thesis Table C.5) and the category of the one training row identical
+to scenario flow C08 (`results/verification/recompute_decision_layer.json`) are removed as well; `unsw_labels.py restore`
+puts the 30 categories back from the user's copy of the dataset (byte for byte, checked) and
+`results/unsw_labels_manifest.json` records only their dataset rows. The
+archived releases v2.0-revision2 to v2.1.2 hold all these labels (the training-row label from v2.1-revision3 on);
+there too they are not covered by CC BY 4.0, although the licence statements of those releases did not say so
+(`LICENSES.md`).
+
+## Analyses added after the academic review (6 December 2026; not yet released)
+
+Scripts r28 to r36 in `src/04_revision/` were added after a comprehensive academic review of the thesis. They are
+exploratory, use the stored outputs and data files only, refit no model, and replace no result of the primary
+analysis. Their outputs are in `results/revision/` and their run records in `results/reproduction/20261206_review_analyses/`
+and `results/reproduction/20261206_review_analyses_fix/` (cloud), and `results/reproduction/20261206_042621_author_r28_r36/`
+and `20261206_045055_author_r28_r36/` (the author's runs: every value identical, after r35 was changed to write a
+file path with forward slashes on Windows too);
+`docs/REPRODUCIBILITY.md` (section 2j) lists them. They are
+not part of release v2.1.2 and are not run by `reproduce.py`; run each with `python src/04_revision/rNN_*.py` from a
+folder where the UNSW-NB15 files can be found.
+
 ## Environment and re-runs
 
 Python 3.13.18, NumPy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1, SciPy 1.18.1, Matplotlib 3.11.2
-(`requirements-lock.txt`); random seed 42 everywhere. `python src/04_revision/reproduce.py` checks the dataset
-hashes, re-runs every analysis script whose data are present, compares each output with the stored one and
-writes a dated report to `results/reproduction/`. Only such logged reports count as evidence of
+(`requirements-lock.txt`); random seed 42 everywhere (r27 also uses seeds 1 to 9). `python src/04_revision/reproduce.py` checks the dataset
+hashes, re-runs every script of r01 to r22, r25 and r26 whose data are present (r23, r24 and r27 are not re-run by it),
+compares each result file it writes with the stored one and reports stored result files it did not rewrite (the
+figures of r15 are redrawn, not compared), and writes a dated report to `results/reproduction/` that states separately whether the run
+was complete and which results differ from the stored ones; with `UNSW_NB15_testing-set.csv` present it puts the removed
+UNSW-NB15 labels back first and removes them again at the end (`unsw_labels.py`). Only such logged reports count as evidence of
 reproduction: the re-runs the first author reported on 17, 21 and 24 October 2026 left no report and are not
 used as evidence. The clean-room re-run of 30 October 2026 and the first author's re-run of 31 October 2026
 (report in `results/reproduction/20261031_153220/`, with his output files and a content comparison) are described in
 `docs/REPRODUCIBILITY.md`. Scripts r25 and r26 were added after that re-run;
 he re-ran them the same evening with identical results (`results/reproduction/20261031_183833/`):
-`python src/04_revision/reproduce.py --only=r25_decision_sensitivity,r26_ttl_and_label_conflicts`.
+`python src/04_revision/reproduce.py --only=r25_decision_sensitivity,r26_ttl_and_label_conflicts`. His re-run of
+5 December 2026 on the version without the UNSW-NB15 labels (`results/reproduction/20261205_030023/`) was complete
+(24 of 24 scripts) and agreed with the stored results except Logistic Regression in r01 and r05, which gave exactly the
+values of his re-run of 31 October 2026 (`docs/REPRODUCIBILITY.md`, section 2g). He re-ran the final version the same
+day (`results/reproduction/20261205_143313/`): complete, with every expected output compared, including the two in
+`data/`, and the same agreement (section 2i).
 
 ## What changed in the revision (summary)
 
@@ -75,6 +163,8 @@ he re-ran them the same evening with identical results (`results/reproduction/20
 > The text below describes the earlier draft of September 2026 and is kept unchanged for audit. Several of its
 > practices were withdrawn in the revision (see "What changed" above), and the files at the top level of
 > `results/` are outputs of that draft, not of the revised analysis in `results/revision/`.
+> Its statement that all datasets are "under their respective open licenses" is not correct for UNSW-NB15; the
+> terms of the four datasets are given in the section Data above.
 
 DADE: Dynamic Adaptive Decision Engine — Reproducibility Package
 This repository contains the complete, reproducible code pipeline for the paper

@@ -328,7 +328,9 @@ table("Table S6. Every scenario: profile, true and shown category, MLS, votes (L
       ["Scenario", "Profile", "True category", "Shown category", "MLS", "Expert votes L/M/H", "Expert consensus",
        "P(change)", "Practitioner votes L/M/H", "Practitioner label", "P(change)", "DADE", "B5"], rows,
       note="Consensus rule: median of four labels with ties to the higher level (practitioners: majority, ties to the higher "
-           "level, 2-1-1 by plurality).")
+           "level, 2-1-1 by plurality). The true categories are labels of the UNSW-NB15 dataset (Moustafa and Slay); they "
+           "are not covered by the open license of this article and keep the terms of that dataset: free use for academic "
+           "research, no commercial use.")
 
 # ---------------------------------------------------------------- S7 raters
 rows = []

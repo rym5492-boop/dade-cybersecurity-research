@@ -1,0 +1,89 @@
+{
+ "full_DADE": {
+  "quadratic_kappa": 0.7425,
+  "mean_cost": 0.6,
+  "high_recall": 0.7344,
+  "decisions_changed_of_120": 0
+ },
+ "a_removed_criteria": {
+  "RTO": {
+   "quadratic_kappa": 0.7618,
+   "mean_cost": 0.5583,
+   "high_recall": 0.7344,
+   "decisions_changed_of_120": 4
+  },
+  "RPO": {
+   "quadratic_kappa": 0.7348,
+   "mean_cost": 0.6167,
+   "high_recall": 0.7344,
+   "decisions_changed_of_120": 3
+  },
+  "RTO-RPO": {
+   "quadratic_kappa": 0.7309,
+   "mean_cost": 0.625,
+   "high_recall": 0.7188,
+   "decisions_changed_of_120": 3
+  }
+ },
+ "b_rank_based_weights": {
+  "ROC": {
+   "quadratic_kappa": 0.7908,
+   "mean_cost": 0.4917,
+   "high_recall": 0.7812,
+   "decisions_changed_of_120": 5
+  },
+  "RS": {
+   "quadratic_kappa": 0.7722,
+   "mean_cost": 0.55,
+   "high_recall": 0.7344,
+   "decisions_changed_of_120": 3
+  },
+  "equal_weights_B2": {
+   "quadratic_kappa": 0.7411,
+   "mean_cost": 0.5833,
+   "high_recall": 0.7344,
+   "decisions_changed_of_120": 5
+  }
+ },
+ "c_september_key": {
+  "answers_given_on_september_form": 72,
+  "mapping_for_those_answers": {
+   "0": 1,
+   "1": 2,
+   "2": 3,
+   "3": 6,
+   "4": 9
+  },
+  "group_weights_analysis_mapping": {
+   "TS": 0.2365,
+   "AC": 0.1832,
+   "BI": 0.2346,
+   "HI": 0.0612,
+   "RTO": 0.0944,
+   "RPO": 0.079,
+   "MLS": 0.1111
+  },
+  "group_weights_literal_september_key": {
+   "TS": 0.2237,
+   "AC": 0.1675,
+   "BI": 0.2185,
+   "HI": 0.071,
+   "RTO": 0.1091,
+   "RPO": 0.0919,
+   "MLS": 0.1183
+  },
+  "rank_order_unchanged": true,
+  "group_CR_literal_september_key": 0.0125,
+  "scenario_decisions_changed_of_30": 0,
+  "loeo_with_literal_key": {
+   "quadratic_kappa": 0.7465,
+   "mean_cost": 0.5833,
+   "high_recall": 0.7344,
+   "decisions_changed_of_120": 1
+  }
+ },
+ "notes": [
+  "Exploratory, added after the academic review of December 2026.",
+  "Profiles P1-P6 move AC, BI, RTO and RPO together, so (a) and (b) can show little difference by design."
+ ]
+}

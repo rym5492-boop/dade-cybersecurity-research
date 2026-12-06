@@ -1,0 +1,21 @@
+# Complete environment of the cloud runs (Python 3.13.18), direct and indirect dependencies, recorded 6 December 2026.
+# The first author's runs of 5 and 6 December 2026 used the same versions of the five direct libraries
+# (requirements-lock.txt) under Python 3.13.17 and 3.14.7. Install with: pip install -r requirements-lock-full.txt
+cloudpickle==3.1.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+joblib==1.6.0
+kiwisolver==1.5.1
+matplotlib==3.11.2
+narwhals==2.30.0
+numpy==2.5.3
+packaging==26.4
+pandas==3.0.5
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+scikit-learn==1.9.1
+scipy==1.18.1
+threadpoolctl==3.8.0
+tzdata==2026.6

@@ -1,0 +1,122 @@
+{
+"alert_cutoff_0.5": {
+"P1": [
+1.0,
+1.0,
+0.0337,
+28.7
+],
+"P2": [
+0.9997,
+0.9968,
+0.0338,
+28.6
+],
+"P3": [
+0.902,
+0.1551,
+0.1684,
+4.9
+],
+"P4": [
+0.0,
+0.0,
+null,
+null
+],
+"P5": [
+0.0,
+0.0,
+null,
+null
+],
+"P6": [
+0.0,
+0.0,
+null,
+null
+]
+},
+"alert_cutoff_validation_fpr1pct": {
+"P1": [
+1.0,
+1.0,
+0.2202,
+3.5
+],
+"P2": [
+1.0,
+1.0,
+0.2202,
+3.5
+],
+"P3": [
+0.961,
+0.4621,
+0.37,
+1.7
+],
+"P4": [
+0.0,
+0.0,
+null,
+null
+],
+"P5": [
+0.0,
+0.0,
+null,
+null
+],
+"P6": [
+0.0,
+0.0,
+null,
+null
+]
+}
+}
+{
+"flows_with_MLS_ge_0.0": {
+"cutoff": 0.0,
+"n": 82332,
+"attack_share": 0.5506,
+"ROC_AUC": {
+"MLS": 0.985,
+"TS": 0.9455,
+"detector_part_of_DPS": 0.963
+},
+"average_precision": {
+"MLS": 0.988,
+"detector_part_of_DPS": 0.9523
+}
+},
+"flows_with_MLS_ge_0.5": {
+"cutoff": 0.5,
+"n": 55312,
+"attack_share": 0.8086,
+"ROC_AUC": {
+"MLS": 0.9635,
+"TS": 0.858,
+"detector_part_of_DPS": 0.8885
+},
+"average_precision": {
+"MLS": 0.9909,
+"detector_part_of_DPS": 0.9552
+}
+},
+"flows_with_MLS_ge_validation_fpr1pct": {
+"cutoff": 0.9123,
+"n": 42265,
+"attack_share": 0.9716,
+"ROC_AUC": {
+"MLS": 0.9627,
+"TS": 0.6859,
+"detector_part_of_DPS": 0.6999
+},
+"average_precision": {
+"MLS": 0.9986,
+"detector_part_of_DPS": 0.9793
+}
+}
+}

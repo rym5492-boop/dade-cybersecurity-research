@@ -30,18 +30,31 @@ The thesis lists the same scripts and their main output files in Appendix E (Tab
 | `r17_base_rate_thresholds.py` | Review 30 Oct, P0-2 | anywhere (UNSW-NB15) | Base-rate correction made explicit: equivalent threshold, TP/FP/FN/TN per prevalence, oracle vs EM-estimated vs misspecified prior, validation-chosen threshold; ranking unchanged |
 | `r18_threshold_study.py` | P0-5 | anywhere (expert and external labels) | Fixed, cost-tuned, High-recall-constrained and nested-selected cut-offs evaluated on held-out scenarios (leave-one-form-out; grouped 5-fold x 100); thresholds locked before scoring the external practitioners; trade-off curves |
 | `r19_ablation_and_paired.py` | P0-4/5, evidence items 3-4 | anywhere | Paired clustered comparisons with High recall, escalation and cost by criticality; confusion matrices; removal of each criterion, of the BIA block and of the detector inputs; equal weights; weight aggregation variants |
-| `r20_error_propagation.py` | Experiments | anywhere (needs r03, r17) | Monte Carlo propagation of detector and BIA uncertainty into the decisions of DADE and B1-B5 |
+| `r20_error_propagation.py` | Experiments | anywhere (UNSW-NB15; needs r03, r17, and the testing file to restore their labels with `unsw_labels.py`) | Monte Carlo propagation of detector and BIA uncertainty into the decisions of DADE and B1-B5 |
 | `r21_panel_audit.py` | P0-4, evidence item 5 | anywhere | Per-rater variability, pairwise agreement, per-scenario consensus uncertainty, consensus-rule sensitivity, expert vs practitioner panels, effective sample size |
-| `r22_cross_dataset_audit.py` | P0-7 | **your machine** for the CIC parts | Subsets of the stored transfer results; feature distributions by dataset; sensitivity to byte features, CICIoT2023 duration unit and forward-only bytes; adaptation rows disjoint from evaluation rows |
+| `r22_cross_dataset_audit.py` | P0-7 | **your machine** for the CIC parts | Subsets of the stored transfer results; feature distributions by dataset; sensitivity to byte features, CICIoT2023 duration unit and forward-only bytes; adaptation rows disjoint from evaluation rows; since 5 Dec 2026 the targets' own scores under each duration unit |
+| `ciciot_iat_check.py` | Data check, 5 Dec 2026 | **your machine** (`balanced_7classes_500000_each.csv`) | Reads the timestamps behind the CICIoT2023 IAT column as Unix seconds, by class (`docs/CICIOT2023_DURATION_UNIT.md`); not run by reproduce.py |
 | `r25_decision_sensitivity.py` | Further review, 31 Oct | anywhere | Exploratory: cost-matrix variants, two-way (scenario and expert) bootstrap, and the effect of correcting the scenario MLS to deployment priors on every rule's decisions |
 | `r26_ttl_and_label_conflicts.py` | Further review, 31 Oct | UNSW-NB15 files | Exploratory: HGB without the TTL features, TTL-only tree, and label conflicts between identical training and test rows |
+| `r27_cicids2017_official_holdout.py` | Data check, 4 Dec 2026 | **your machine** (official CICIDS2017 MachineLearningCVE files; `cicids2017_cleaned.csv` for the check) | Exploratory: r08 on the official release, files merged in the provider's order; value-by-value check against the cleaned file; 52, 60 and 78 columns, ten seeds each; released rows with all columns; not in reproduce.py |
+| `r28_external_panel_intervals.py` | Academic review, 6 Dec 2026 (A1) | stored outputs, `data/` | Exploratory: bootstrap intervals (scenario and two-way) for the comparisons against the four external practitioners |
+| `r29_h1_inference.py` | Academic review, 6 Dec 2026 (A2, A3) | stored outputs, `data/` | Exploratory: H1 with experts and scenarios resampled; Bonferroni for 5 and for 20 comparisons; each expert left out; best in-sample cut-offs |
+| `r30_alert_load_and_detector_part.py` | Academic review, 6 Dec 2026 (A4, A6) | UNSW-NB15 test file, stored scores | Exploratory: DADE levels of all test-file alerts per profile at 0.5 and at r17's validation threshold; ROC-AUC among alerts |
+| `r31_scenario_mls_calibration.py` | Academic review, 6 Dec 2026 (A5) | UNSW-NB15 test file, stored scores | Exploratory: observed attack share at each scenario score; scenario scores corrected to attack shares of 10%, 5% and 1% |
+| `r32_criteria_and_weights_sensitivity.py` | Academic review, 6 Dec 2026 (A7) | `data/`, stored outputs | Exploratory: RTO and RPO removed; rank-order-centroid and rank-sum weights; the literal September scale key |
+| `r33_label_quality.py` | Academic review, 6 Dec 2026 (A8) | `data/` | Exploratory: effect of position in the form; comparisons without E3's labels |
+| `r34_alert_level_checks.py` | Academic review, 6 Dec 2026 (A9) | UNSW-NB15 files, stored outputs | Exploratory: category and severity error on alerts; redraws kept to alerts and to the confidence band; overlap of FIT, VAL, CAL and test rows |
+| `r35_ciciot2023_family_holdout_report.py` | Academic review, 6 Dec 2026 (A10) | stored result | Report of the stored CICIoT2023 family hold-out, checked from its confusion matrices; no new computation |
+| `r36_feedback_round_check.py` | Academic review, 6 Dec 2026 (A7) | `data/` | Exploratory: each suggested value of the October feedback round against the most consistent value; fewest changes reaching CR 0.10 |
+| `run_review_analyses.py` | Author's run, 6 Dec 2026 | **your machine** (UNSW-NB15 files in `data/`) | Runs r28 to r36 (twice by default), compares each output with the stored one, puts the stored files back, and writes a report under `results/reproduction/`; not part of `reproduce.py` |
 | `r23_provenance_manifest.py` | P0-6 | anywhere | SHA-256 of the dataset files, FIT/VAL/CAL row ids, scenario test rows, versions |
 | `r24_figures_revision2.py` | Figures 6-9 | anywhere | Workflow, threshold trade-off, ablation and error-propagation figures from the result files |
-| `reproduce.py` | P0-6 | your machine | Runs every script, checks dataset hashes and compares every output with the stored one; writes a dated report |
+| `reproduce.py` | P0-6 | your machine | Runs r01 to r22, r25 and r26 when their data are present (not r23, r24, r27 or the helper scripts), checks dataset hashes, compares every file a script writes with the stored one and reports stored result files it did not rewrite (the figures of r15 are redrawn, not compared); writes a dated report that states separately whether the run was complete and which results differ from the stored ones |
 | `compare_outputs.py` | P0-6 | anywhere | Compares two result folders by content (JSON values, parsed CSV, NPZ arrays, text without line endings); used by reproduce.py |
 | `hash_line_endings.py` | P0-6 | anywhere | SHA-256 of a file as stored, with LF and with CRLF line endings |
-| `label_timing.py` | Thesis §3.4 and Table 3.8 (added 4 Nov 2026) | anywhere (needs only `data/`) | Minutes between each expert's October AHP revision and the same expert's scenario labels, from `data/label_submission_times.csv`; checks the revision times against the revision log |
-| `ahp_min_changes.py` | Thesis §3.4 (added 4 Nov 2026) | anywhere (needs only `data/`) | Fewest changed pairs that would have brought E5's September AHP answers to CR ≤ 0.10: no set of 7 pairs can, even with any value in [1/9, 9] (convex minimization over all 116,280 sets), and one set of 8 changes on the 1–9 scale does (CR 0.087) |
+| `unsw_labels.py` | Dataset terms, 4 Dec 2026 | **your machine** (`UNSW_NB15_testing-set.csv`; `check` needs no data) | Removes the UNSW-NB15 labels of the test flows from the three model-score files, `results/ablation_sample.csv` and the examples in `results/cross_sector_results.json` (`strip`), puts them back into the model-score files from your copy of the dataset after checking them against `results/unsw_labels_manifest.json` (`restore`), and fails if it finds a label outside the pinned exceptions, looking at field names and values in `results/`, `data/`, `docs/` and the top-level text files (with `--data`, also comparing with the dataset) (`check`; what it does not cover is listed in its docstring); reads NPZ files without running pickled code; called by reproduce.py |
+| `label_timing.py` | Thesis §3.4 and Table 3.8 (added 4 Nov 2026) | anywhere (needs only `data/`) | Minutes between each expert's October AHP revision and the same expert's scenario labels, from `data/label_intervals.csv` (the submission times are not published, `docs/REDACTION.md`; they were checked against the revision log on 4 November 2026) |
+| `ahp_min_changes.py` | Thesis §3.4 (added 4 Nov 2026) | anywhere (needs only `data/`) | Fewest changed pairs that would have brought one expert's September AHP answers to CR ≤ 0.10 (thesis Section 3.4); its output is not in the public release because it describes one expert's answers |
 
 Order: as in `reproduce.py`: r01 to r22, then r25 and r26. r04 needs r03; r10 needs r09; r14 needs r09, r10 and
 r13; r20 needs r03 and r17. r07, r08, r12 and the CIC parts of r22 run on the machine that holds the CIC datasets.
@@ -109,7 +122,7 @@ source file under each table.
 All AHP revision answers arrived (E1, E2, E6 targeted pairs; E3, E5 full repeat). They are in
 `data/ahp_expert_judgments_anonymized.json` (`pairwise_responses`; the September answers are kept in
 `pairwise_responses_original_sept2026`, with a `revision_log`). r06, r10, r13 and r14 were then run on
-20–21 October 2026; r10 is unchanged since commit a5788aa.
+20–21 October 2026; r10 is unchanged since commit a5788aa of the original repository (public copy 873c3a7).
 
 ## When the expert scenario answers arrive (step-by-step; done 21 Oct 2026)
 
@@ -129,11 +142,10 @@ All AHP revision answers arrived (E1, E2, E6 targeted pairs; E3, E5 full repeat)
    and is reported as exploratory.
 
 ### Decision log — E3 AHP re-elicitation (2026-10-18, revised 2026-10-20)
-- E3's original answers: all 21 = 5 ("equal"), so no weights can be derived.
-- E3's re-elicitation (Tally pexRNB, submitted 2026-10-18 10:04 +0300): 20 of 21 answers = 6, one answer = 7. CR = 0.134 (> 0.10). The answers always favour the right-hand criterion, which ranks TS last and MLS first. This is a same-side response pattern.
-- 18 Oct: E3 was first marked for exclusion. **20 Oct: that decision is withdrawn.** The rule fixed in Section 4.6 before any answer was received is that revised answers replace the originals. Excluding E3 alone would also treat E3 (CR 0.134) differently from E2, whose original answers (CR 0.106) are kept.
+- One expert's original answers allowed no weights, and the same expert's repeat (18 October 2026) was inconsistent (CR > 0.10) with a same-side response pattern; the individual answers are not in the public release (thesis Section 3.4).
+- 18 Oct: E3 was first marked for exclusion. **20 Oct: that decision is withdrawn.** The rule fixed in Section 4.6 before any answer was received is that revised answers replace the originals. Excluding E3 alone would also treat E3 differently from another expert whose slightly inconsistent original answers are kept.
 - Primary analysis: E3's repeat replaces the original, as the rule requires. Sensitivity: the variant without E3 (in r06 as "AIJ_consistent_only" / "AIJ_excluding_most_inconsistent [E3]", and in r14 for the leave-one-expert-out decisions).
 - Effect, checked on 20 Oct with E1 and E6 revised and E2 and E5 original: DADE gives the same level for all 30 scenarios with or without E3; under leave-one-expert-out, 1 of 120 decisions differs.
-- Final check (21 Oct, all answers in: E2 accepted its three suggestions, E5's full repeat CR 0.075): without E3, 2 of 30 group decisions (A10, C05) and 3 of 120 leave-one-expert-out decisions differ (r14).
-- E1 and E6 accepted every suggested value (CR 0.354 → 0.058 and 0.233 → 0.096). Because the suggestions were shown, their new consistency partly reflects the feedback; the paper says so.
+- Final check (21 Oct, all answers in): without E3, 2 of 30 group decisions (A10, C05) and 3 of 120 leave-one-expert-out decisions differ (r14).
+- Experts who were shown suggested values accepted them; because the suggestions were shown, their new consistency partly reflects the feedback; the thesis says so.
 - E3's scenario labels are a separate task and are kept.

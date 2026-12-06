@@ -1,156 +1,7 @@
 {
   "experts": {
-    "raters": {
-      "E1": {
-        "n": 20,
-        "label_distribution": {
-          "Low": 3,
-          "Medium": 5,
-          "High": 12
-        },
-        "kappa_with_consensus_of_others": 0.5703,
-        "kappa_with_DADE": 0.5745,
-        "kappa_with_B5": 0.6653,
-        "mean_cost_DADE": 0.9
-      },
-      "E2": {
-        "n": 20,
-        "label_distribution": {
-          "Low": 5,
-          "Medium": 6,
-          "High": 9
-        },
-        "kappa_with_consensus_of_others": 0.8,
-        "kappa_with_DADE": 0.72,
-        "kappa_with_B5": 0.8175,
-        "mean_cost_DADE": 0.65
-      },
-      "E3": {
-        "n": 20,
-        "label_distribution": {
-          "Low": 2,
-          "Medium": 2,
-          "High": 16
-        },
-        "kappa_with_consensus_of_others": 0.6354,
-        "kappa_with_DADE": 0.537,
-        "kappa_with_B5": 0.3548,
-        "mean_cost_DADE": 1.2
-      },
-      "E4": {
-        "n": 20,
-        "label_distribution": {
-          "Low": 5,
-          "Medium": 6,
-          "High": 9
-        },
-        "kappa_with_consensus_of_others": 0.7857,
-        "kappa_with_DADE": 0.96,
-        "kappa_with_B5": 0.8175,
-        "mean_cost_DADE": 0.05
-      },
-      "E5": {
-        "n": 20,
-        "label_distribution": {
-          "Low": 3,
-          "Medium": 11,
-          "High": 6
-        },
-        "kappa_with_consensus_of_others": 0.6983,
-        "kappa_with_DADE": 0.7475,
-        "kappa_with_B5": 0.6567,
-        "mean_cost_DADE": 0.4
-      },
-      "E6": {
-        "n": 20,
-        "label_distribution": {
-          "Low": 3,
-          "Medium": 5,
-          "High": 12
-        },
-        "kappa_with_consensus_of_others": 0.6465,
-        "kappa_with_DADE": 0.8729,
-        "kappa_with_B5": 0.6951,
-        "mean_cost_DADE": 0.4
-      }
-    },
-    "pairwise": {
-      "E1-E2": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.6512,
-        "exact_agreement": 0.7
-      },
-      "E1-E3": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.4828,
-        "exact_agreement": 0.7
-      },
-      "E1-E4": {
-        "n_shared": 20,
-        "quadratic_kappa": 0.5669,
-        "exact_agreement": 0.6
-      },
-      "E1-E5": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.4286,
-        "exact_agreement": 0.5
-      },
-      "E1-E6": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.5455,
-        "exact_agreement": 0.7
-      },
-      "E2-E3": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.5833,
-        "exact_agreement": 0.6
-      },
-      "E2-E4": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.8889,
-        "exact_agreement": 0.8
-      },
-      "E2-E5": {
-        "n_shared": 20,
-        "quadratic_kappa": 0.7706,
-        "exact_agreement": 0.75
-      },
-      "E2-E6": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.4898,
-        "exact_agreement": 0.5
-      },
-      "E3-E4": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.5833,
-        "exact_agreement": 0.6
-      },
-      "E3-E5": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.3243,
-        "exact_agreement": 0.5
-      },
-      "E3-E6": {
-        "n_shared": 20,
-        "quadratic_kappa": 0.5588,
-        "exact_agreement": 0.7
-      },
-      "E4-E5": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.8571,
-        "exact_agreement": 0.8
-      },
-      "E4-E6": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.7826,
-        "exact_agreement": 0.8
-      },
-      "E5-E6": {
-        "n_shared": 10,
-        "quadratic_kappa": 0.2683,
-        "exact_agreement": 0.4
-      }
-    },
+    "raters": {},
+    "pairwise": {},
     "scenarios": {
       "A01": {
         "votes_LMH": [
@@ -165,7 +16,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Normal",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.919
       },
@@ -182,7 +33,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Worms",
+        "true_category": "",
         "shown_category": "Worms",
         "MLS": 0.996
       },
@@ -199,7 +50,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Backdoor",
+        "true_category": "",
         "shown_category": "DoS",
         "MLS": 1.0
       },
@@ -216,7 +67,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P5",
-        "true_category": "Generic",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.813
       },
@@ -233,7 +84,7 @@
         "DADE": "Low",
         "B5": "Medium",
         "profile": "P6",
-        "true_category": "Fuzzers",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.703
       },
@@ -250,7 +101,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Analysis",
+        "true_category": "",
         "shown_category": "Backdoor",
         "MLS": 1.0
       },
@@ -267,7 +118,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Shellcode",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.914
       },
@@ -284,7 +135,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Reconnaissance",
+        "true_category": "",
         "shown_category": "Reconnaissance",
         "MLS": 0.428
       },
@@ -301,7 +152,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Exploits",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 1.0
       },
@@ -318,7 +169,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P5",
-        "true_category": "DoS",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.801
       },
@@ -335,7 +186,7 @@
         "DADE": "Low",
         "B5": "Low",
         "profile": "P6",
-        "true_category": "Exploits",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.515
       },
@@ -352,7 +203,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "DoS",
+        "true_category": "",
         "shown_category": "DoS",
         "MLS": 0.997
       },
@@ -369,7 +220,7 @@
         "DADE": "Medium",
         "B5": "Low",
         "profile": "P5",
-        "true_category": "Normal",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 0.338
       },
@@ -386,7 +237,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Generic",
+        "true_category": "",
         "shown_category": "Generic",
         "MLS": 0.996
       },
@@ -403,7 +254,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Backdoor",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.801
       },
@@ -420,7 +271,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Fuzzers",
+        "true_category": "",
         "shown_category": "Backdoor",
         "MLS": 1.0
       },
@@ -437,7 +288,7 @@
         "DADE": "Low",
         "B5": "Low",
         "profile": "P5",
-        "true_category": "Shellcode",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.36
       },
@@ -454,7 +305,7 @@
         "DADE": "Low",
         "B5": "Low",
         "profile": "P6",
-        "true_category": "Analysis",
+        "true_category": "",
         "shown_category": "Normal",
         "MLS": 0.515
       },
@@ -471,7 +322,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Reconnaissance",
+        "true_category": "",
         "shown_category": "Reconnaissance",
         "MLS": 0.801
       },
@@ -488,7 +339,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Worms",
+        "true_category": "",
         "shown_category": "Worms",
         "MLS": 0.703
       },
@@ -505,7 +356,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Analysis",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 0.703
       },
@@ -522,7 +373,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Generic",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.572
       },
@@ -539,7 +390,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Shellcode",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.882
       },
@@ -556,7 +407,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P5",
-        "true_category": "Backdoor",
+        "true_category": "",
         "shown_category": "Analysis",
         "MLS": 1.0
       },
@@ -573,7 +424,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "DoS",
+        "true_category": "",
         "shown_category": "Normal",
         "MLS": 0.532
       },
@@ -590,7 +441,7 @@
         "DADE": "Low",
         "B5": "Medium",
         "profile": "P6",
-        "true_category": "Reconnaissance",
+        "true_category": "",
         "shown_category": "Reconnaissance",
         "MLS": 0.997
       },
@@ -607,7 +458,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P6",
-        "true_category": "Worms",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.958
       },
@@ -624,7 +475,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Normal",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.703
       },
@@ -641,7 +492,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Fuzzers",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.411
       },
@@ -658,7 +509,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Exploits",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 0.813
       }
@@ -740,88 +591,8 @@
     }
   },
   "practitioners": {
-    "raters": {
-      "X1": {
-        "n": 30,
-        "label_distribution": {
-          "Low": 5,
-          "Medium": 11,
-          "High": 14
-        },
-        "kappa_with_consensus_of_others": 0.6452,
-        "kappa_with_DADE": 0.6319,
-        "kappa_with_B5": 0.7904,
-        "mean_cost_DADE": 0.7333
-      },
-      "X2": {
-        "n": 30,
-        "label_distribution": {
-          "Low": 1,
-          "Medium": 10,
-          "High": 19
-        },
-        "kappa_with_consensus_of_others": 0.4444,
-        "kappa_with_DADE": 0.3972,
-        "kappa_with_B5": 0.5161,
-        "mean_cost_DADE": 1.2
-      },
-      "X3": {
-        "n": 30,
-        "label_distribution": {
-          "Low": 5,
-          "Medium": 14,
-          "High": 11
-        },
-        "kappa_with_consensus_of_others": 0.717,
-        "kappa_with_DADE": 0.8408,
-        "kappa_with_B5": 0.6429,
-        "mean_cost_DADE": 0.2333
-      },
-      "X4": {
-        "n": 30,
-        "label_distribution": {
-          "Low": 6,
-          "Medium": 9,
-          "High": 15
-        },
-        "kappa_with_consensus_of_others": 0.4904,
-        "kappa_with_DADE": 0.5954,
-        "kappa_with_B5": 0.5763,
-        "mean_cost_DADE": 0.6667
-      }
-    },
-    "pairwise": {
-      "X1-X2": {
-        "n_shared": 30,
-        "quadratic_kappa": 0.4681,
-        "exact_agreement": 0.7
-      },
-      "X1-X3": {
-        "n_shared": 30,
-        "quadratic_kappa": 0.7771,
-        "exact_agreement": 0.7667
-      },
-      "X1-X4": {
-        "n_shared": 30,
-        "quadratic_kappa": 0.4798,
-        "exact_agreement": 0.6
-      },
-      "X2-X3": {
-        "n_shared": 30,
-        "quadratic_kappa": 0.4444,
-        "exact_agreement": 0.5667
-      },
-      "X2-X4": {
-        "n_shared": 30,
-        "quadratic_kappa": 0.3046,
-        "exact_agreement": 0.5
-      },
-      "X3-X4": {
-        "n_shared": 30,
-        "quadratic_kappa": 0.5509,
-        "exact_agreement": 0.7
-      }
-    },
+    "raters": {},
+    "pairwise": {},
     "scenarios": {
       "A01": {
         "votes_LMH": [
@@ -836,7 +607,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Normal",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.919
       },
@@ -853,7 +624,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Worms",
+        "true_category": "",
         "shown_category": "Worms",
         "MLS": 0.996
       },
@@ -870,7 +641,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Backdoor",
+        "true_category": "",
         "shown_category": "DoS",
         "MLS": 1.0
       },
@@ -887,7 +658,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P5",
-        "true_category": "Generic",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.813
       },
@@ -904,7 +675,7 @@
         "DADE": "Low",
         "B5": "Medium",
         "profile": "P6",
-        "true_category": "Fuzzers",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.703
       },
@@ -921,7 +692,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Analysis",
+        "true_category": "",
         "shown_category": "Backdoor",
         "MLS": 1.0
       },
@@ -938,7 +709,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Shellcode",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.914
       },
@@ -955,7 +726,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Reconnaissance",
+        "true_category": "",
         "shown_category": "Reconnaissance",
         "MLS": 0.428
       },
@@ -972,7 +743,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Exploits",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 1.0
       },
@@ -989,7 +760,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P5",
-        "true_category": "DoS",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.801
       },
@@ -1006,7 +777,7 @@
         "DADE": "Low",
         "B5": "Low",
         "profile": "P6",
-        "true_category": "Exploits",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.515
       },
@@ -1023,7 +794,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "DoS",
+        "true_category": "",
         "shown_category": "DoS",
         "MLS": 0.997
       },
@@ -1040,7 +811,7 @@
         "DADE": "Medium",
         "B5": "Low",
         "profile": "P5",
-        "true_category": "Normal",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 0.338
       },
@@ -1057,7 +828,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Generic",
+        "true_category": "",
         "shown_category": "Generic",
         "MLS": 0.996
       },
@@ -1074,7 +845,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Backdoor",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.801
       },
@@ -1091,7 +862,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Fuzzers",
+        "true_category": "",
         "shown_category": "Backdoor",
         "MLS": 1.0
       },
@@ -1108,7 +879,7 @@
         "DADE": "Low",
         "B5": "Low",
         "profile": "P5",
-        "true_category": "Shellcode",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.36
       },
@@ -1125,7 +896,7 @@
         "DADE": "Low",
         "B5": "Low",
         "profile": "P6",
-        "true_category": "Analysis",
+        "true_category": "",
         "shown_category": "Normal",
         "MLS": 0.515
       },
@@ -1142,7 +913,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Reconnaissance",
+        "true_category": "",
         "shown_category": "Reconnaissance",
         "MLS": 0.801
       },
@@ -1159,7 +930,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Worms",
+        "true_category": "",
         "shown_category": "Worms",
         "MLS": 0.703
       },
@@ -1176,7 +947,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Analysis",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 0.703
       },
@@ -1193,7 +964,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "Generic",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.572
       },
@@ -1210,7 +981,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Shellcode",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.882
       },
@@ -1227,7 +998,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P5",
-        "true_category": "Backdoor",
+        "true_category": "",
         "shown_category": "Analysis",
         "MLS": 1.0
       },
@@ -1244,7 +1015,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P1",
-        "true_category": "DoS",
+        "true_category": "",
         "shown_category": "Normal",
         "MLS": 0.532
       },
@@ -1261,7 +1032,7 @@
         "DADE": "Low",
         "B5": "Medium",
         "profile": "P6",
-        "true_category": "Reconnaissance",
+        "true_category": "",
         "shown_category": "Reconnaissance",
         "MLS": 0.997
       },
@@ -1278,7 +1049,7 @@
         "DADE": "Medium",
         "B5": "Medium",
         "profile": "P6",
-        "true_category": "Worms",
+        "true_category": "",
         "shown_category": "Shellcode",
         "MLS": 0.958
       },
@@ -1295,7 +1066,7 @@
         "DADE": "Medium",
         "B5": "High",
         "profile": "P4",
-        "true_category": "Normal",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.703
       },
@@ -1312,7 +1083,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P2",
-        "true_category": "Fuzzers",
+        "true_category": "",
         "shown_category": "Fuzzers",
         "MLS": 0.411
       },
@@ -1329,7 +1100,7 @@
         "DADE": "High",
         "B5": "High",
         "profile": "P3",
-        "true_category": "Exploits",
+        "true_category": "",
         "shown_category": "Exploits",
         "MLS": 0.813
       }

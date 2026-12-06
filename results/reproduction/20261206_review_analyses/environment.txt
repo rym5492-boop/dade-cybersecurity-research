@@ -1,0 +1,4 @@
+date: 2026-12-06T02:20:19+03:00
+python: Python 3.13.18
+sklearn 1.9.1 numpy 2.5.3 pandas 3.0.5 scipy 1.18.1
+repo HEAD: 46c1afb (scripts uncommitted at run time)

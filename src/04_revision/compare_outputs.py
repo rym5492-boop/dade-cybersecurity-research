@@ -5,7 +5,7 @@ Content-level comparison of two result folders (added 31 October 2026 after the 
     python src/04_revision/compare_outputs.py <reference_folder> <new_folder> [report.md]
 
 Rules, per file present in both folders:
-  .json  every leaf compared; numbers equal within 1e-9; keys holding run times or platform ignored
+  .json  every leaf compared; numbers equal within 1e-9 (a NaN equals only a NaN); keys holding run times or platform ignored
   .csv   parsed with pandas; same columns and shape; numeric columns equal within 1e-9, text columns equal
   .npz   same array names and shapes; numeric arrays equal within 1e-9 (np.allclose, NaN equal to NaN); text
          (object) arrays are not unpickled and are compared by their stored bytes
@@ -47,11 +47,11 @@ def compare(ref: Path, new: Path) -> str:
         b = dict(leaves(json.loads(new.read_text("utf-8-sig"))))
         diff, worst = [], 0.0
         for k in sorted(set(a) | set(b)):
-            if any(t in k for t in IGNORE_KEYS):
+            if k.rsplit("/", 1)[-1] in IGNORE_KEYS:   # run times and environment only (the last key)
                 continue
             x, y = a.get(k, "MISSING"), b.get(k, "MISSING")
             if num(x) and num(y):
-                if abs(x - y) > TOL:
+                if abs(x - y) > TOL or (x != x) != (y != y):   # a NaN differs from any number
                     diff.append(k); worst = max(worst, abs(x - y))
             elif x != y:
                 diff.append(k)

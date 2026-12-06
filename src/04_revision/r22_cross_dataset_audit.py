@@ -16,6 +16,9 @@ stored r07 results alone).
 4. Independence of the target adaptation: in r07 the 1% and 5% labelled target samples are drawn from the target
    training part and the evaluation uses the disjoint 30% test part; the script repeats those splits on every
    dataset file present and asserts that no row is shared.
+5. (added 5 Dec 2026) The targets' own scores under each reading of the CICIoT2023 duration: the held-out balanced
+   accuracy of each dataset (the diagonal of r07), recomputed with that duration read as seconds, milliseconds and
+   microseconds, because the unit changes which durations are clipped before bytes_per_s is computed.
 Outputs: results/revision/r22_cross_dataset_audit.json
 """
 import json
@@ -112,6 +115,19 @@ def transfer(data, feats):
     return res
 
 
+def own_scores(data, feats):
+    res = {}
+    for k, d in data.items():
+        tr, te = train_test_split(d, test_size=0.30, stratify=d["label"], random_state=SEED)
+        sc = StandardScaler().fit(prep(tr[feats].values))
+        clf = RandomForestClassifier(n_estimators=100, max_depth=12, random_state=SEED, n_jobs=-1)
+        clf.fit(sc.transform(prep(tr[feats].values)), tr["label"])
+        p = clf.predict_proba(sc.transform(prep(te[feats].values)))[:, 1]
+        res[k] = {"balanced_accuracy": round(balanced_accuracy_score(te["label"].values, (p >= 0.5).astype(int)), 4),
+                  "roc_auc": round(roc_auc_score(te["label"].values, p), 4)}
+    return res
+
+
 base = load("V0")
 out["datasets_available"] = sorted(base)
 out["feature_distributions"] = {k: {f: {str(c): [round(float(x), 4) for x in np.percentile(d.loc[d["label"] == c, f], [5, 50, 95])]
@@ -138,6 +154,12 @@ if len(base) >= 2:
         out["sensitivity"]["V2_CICIoT_duration_us"] = transfer(load("V2_us"), FEATS)
     if "CICIDS2017" in base:
         out["sensitivity"]["V3_CICIDS_bytes_doubled"] = transfer(load("V3"), FEATS)
+    if "CICIoT2023" in base:   # added 5 Dec 2026: the targets' own scores under each reading of the CICIoT2023 duration
+        out["own_score_by_duration_unit"] = {
+            "how": "balanced accuracy of each dataset on its own held-out 30% (as the diagonal of r07), with the CICIoT2023 "
+                   "duration read as seconds (V0, must equal r07), milliseconds and microseconds; the unit changes which "
+                   "durations are clipped at 1e-6 s before bytes_per_s is computed, so the CICIoT2023 score can change",
+            **{v: own_scores(load(k), FEATS) for v, k in (("seconds", "V0"), ("milliseconds", "V2_ms"), ("microseconds", "V2_us"))}}
 save_json(out, "r22_cross_dataset_audit.json")
 print(json.dumps(out["stored_r07_subsets"], indent=1))
 print("datasets available:", out["datasets_available"])

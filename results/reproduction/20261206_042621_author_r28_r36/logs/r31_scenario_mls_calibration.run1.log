@@ -1,0 +1,127 @@
+{
+ "over_by_0.10": 21,
+ "examples": {
+  "A01": {
+   "MLS_shown": 0.919,
+   "test_flows_with_this_score": 642,
+   "attack_share_among_them": 0.704
+  },
+  "A02": {
+   "MLS_shown": 0.996,
+   "test_flows_with_this_score": 3094,
+   "attack_share_among_them": 0.989
+  },
+  "A03": {
+   "MLS_shown": 1.0,
+   "test_flows_with_this_score": 24883,
+   "attack_share_among_them": 1.0
+  },
+  "A04": {
+   "MLS_shown": 0.813,
+   "test_flows_with_this_score": 938,
+   "attack_share_among_them": 0.4446
+  },
+  "A05": {
+   "MLS_shown": 0.703,
+   "test_flows_with_this_score": 1587,
+   "attack_share_among_them": 0.2142
+  },
+  "A06": {
+   "MLS_shown": 1.0,
+   "test_flows_with_this_score": 24883,
+   "attack_share_among_them": 1.0
+  }
+ },
+ "changes": {
+  "0.1": {
+   "corrected_MLS_range": [
+    0.0259,
+    1.0
+   ],
+   "decisions_changed_of_30": {
+    "DADE_AHP": 4,
+    "B1_ML_only": 21,
+    "B2_equal_weight": 8,
+    "B5_ML_x_impact": 15
+   },
+   "DADE_vs_B2_disagree_of_30": 4,
+   "levels_after": {
+    "DADE_AHP": {
+     "Low": 7,
+     "Medium": 11,
+     "High": 12
+    },
+    "B1_ML_only": {
+     "Low": 18,
+     "Medium": 3,
+     "High": 9
+    },
+    "B5_ML_x_impact": {
+     "Low": 10,
+     "Medium": 11,
+     "High": 9
+    }
+   }
+  },
+  "0.05": {
+   "corrected_MLS_range": [
+    0.0125,
+    1.0
+   ],
+   "decisions_changed_of_30": {
+    "DADE_AHP": 5,
+    "B1_ML_only": 21,
+    "B2_equal_weight": 9,
+    "B5_ML_x_impact": 17
+   },
+   "DADE_vs_B2_disagree_of_30": 4,
+   "levels_after": {
+    "DADE_AHP": {
+     "Low": 7,
+     "Medium": 12,
+     "High": 11
+    },
+    "B1_ML_only": {
+     "Low": 20,
+     "Medium": 1,
+     "High": 9
+    },
+    "B5_ML_x_impact": {
+     "Low": 10,
+     "Medium": 13,
+     "High": 7
+    }
+   }
+  },
+  "0.01": {
+   "corrected_MLS_range": [
+    0.0024,
+    1.0
+   ],
+   "decisions_changed_of_30": {
+    "DADE_AHP": 5,
+    "B1_ML_only": 25,
+    "B2_equal_weight": 11,
+    "B5_ML_x_impact": 20
+   },
+   "DADE_vs_B2_disagree_of_30": 6,
+   "levels_after": {
+    "DADE_AHP": {
+     "Low": 7,
+     "Medium": 12,
+     "High": 11
+    },
+    "B1_ML_only": {
+     "Low": 21,
+     "Medium": 4,
+     "High": 5
+    },
+    "B5_ML_x_impact": {
+     "Low": 11,
+     "Medium": 14,
+     "High": 5
+    }
+   }
+  }
+ }
+}

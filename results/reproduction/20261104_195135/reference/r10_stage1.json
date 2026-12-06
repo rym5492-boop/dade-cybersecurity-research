@@ -99,12 +99,5 @@
       0
     ]
   ],
-  "form_assignment": {
-    "E1": "AB",
-    "E2": "BC",
-    "E3": "CA",
-    "E4": "AB",
-    "E5": "BC",
-    "E6": "CA"
-  }
+  "form_assignment": {}
 }

@@ -1,42 +1,5 @@
 {
-  "individual": {
-    "E1": {
-      "CR_geometric_mean": 0.0575,
-      "CR_eigenvalue": 0.058,
-      "straight_lined_all_equal": false,
-      "consistent_CR_le_0.10": true
-    },
-    "E2": {
-      "CR_geometric_mean": 0.0053,
-      "CR_eigenvalue": 0.0053,
-      "straight_lined_all_equal": false,
-      "consistent_CR_le_0.10": true
-    },
-    "E3": {
-      "CR_geometric_mean": 0.134,
-      "CR_eigenvalue": 0.1344,
-      "straight_lined_all_equal": false,
-      "consistent_CR_le_0.10": false
-    },
-    "E4": {
-      "CR_geometric_mean": 0.0786,
-      "CR_eigenvalue": 0.0789,
-      "straight_lined_all_equal": false,
-      "consistent_CR_le_0.10": true
-    },
-    "E5": {
-      "CR_geometric_mean": 0.0747,
-      "CR_eigenvalue": 0.0755,
-      "straight_lined_all_equal": false,
-      "consistent_CR_le_0.10": true
-    },
-    "E6": {
-      "CR_geometric_mean": 0.0957,
-      "CR_eigenvalue": 0.0961,
-      "straight_lined_all_equal": false,
-      "consistent_CR_le_0.10": true
-    }
-  },
+  "individual": {},
   "aggregation_variants": {
     "AIJ_all_six (paper)": {
       "weights": {
@@ -194,36 +157,5 @@
       "MLS": 0.153
     }
   },
-  "projected_targeted_revision_effect": {
-    "E1": {
-      "CR_before": 0.0575,
-      "CR_if_suggestions_accepted": 0.0575,
-      "questions_sent": [
-        1,
-        2,
-        7,
-        12,
-        17,
-        18
-      ]
-    },
-    "E2": {
-      "CR_before": 0.0053,
-      "CR_if_suggestions_accepted": 0.0053,
-      "questions_sent": [
-        2,
-        7,
-        18
-      ]
-    },
-    "E6": {
-      "CR_before": 0.0957,
-      "CR_if_suggestions_accepted": 0.0957,
-      "questions_sent": [
-        15,
-        17,
-        19
-      ]
-    }
-  }
+  "projected_targeted_revision_effect": {}
 }

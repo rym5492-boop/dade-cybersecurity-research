@@ -46,59 +46,8 @@
   "unanimous_scenarios": 12,
   "sensitivity_not_preregistered": {
     "median_rule_differs_from_prereg_rule": [],
-    "alpha_leave_one_rater_out": {
-      "X1": 0.4021,
-      "X2": 0.5822,
-      "X3": 0.3887,
-      "X4": 0.5745
-    },
-    "rater_label_distribution": {
-      "X1": {
-        "Low": 5,
-        "Medium": 11,
-        "High": 14
-      },
-      "X2": {
-        "Low": 1,
-        "Medium": 10,
-        "High": 19
-      },
-      "X3": {
-        "Low": 5,
-        "Medium": 14,
-        "High": 11
-      },
-      "X4": {
-        "Low": 6,
-        "Medium": 9,
-        "High": 15
-      }
-    },
-    "pairwise": {
-      "X1-X2": {
-        "exact": 0.7,
-        "quadratic_kappa": 0.468
-      },
-      "X1-X3": {
-        "exact": 0.767,
-        "quadratic_kappa": 0.777
-      },
-      "X1-X4": {
-        "exact": 0.6,
-        "quadratic_kappa": 0.48
-      },
-      "X2-X3": {
-        "exact": 0.567,
-        "quadratic_kappa": 0.444
-      },
-      "X2-X4": {
-        "exact": 0.5,
-        "quadratic_kappa": 0.305
-      },
-      "X3-X4": {
-        "exact": 0.7,
-        "quadratic_kappa": 0.551
-      }
-    }
+    "alpha_leave_one_rater_out": {},
+    "rater_label_distribution": {},
+    "pairwise": {}
   }
 }

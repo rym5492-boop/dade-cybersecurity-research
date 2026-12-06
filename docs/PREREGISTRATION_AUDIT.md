@@ -7,12 +7,12 @@ This audit answers item P0-3 of the supervisor's review of 30 October 2026: veri
 
 | Event | Commit (original repository) | Time (UTC+3) | How to check |
 | --- | --- | --- | --- |
-| Decision evaluation (r10) and scenario template committed before any expert label | a5788aa | 17 Oct 2026 14:16 | Commit signed by GitHub (web upload); `git show a5788aa` |
+| Decision evaluation (r10) and scenario template committed before any expert label | a5788aa | 17 Oct 2026 14:16 | Commit signed by GitHub (web upload); GitHub's verified_at on the original 2 s after the commit time; in this public clone `git show 873c3a7` |
 | First expert scenario label submitted | (Tally scenario forms) | 18 Oct 2026 | Submission times exported from the form service; all scenario submissions fall between 18 and 20 October |
 | External-panel addendum committed | 42c1b19 | 18 Oct 2026 00:28 | Signed by GitHub; the first external answer (X2) had been submitted at 00:26, two minutes earlier |
 | Timing note added to the addendum | ecee1dd | 20 Oct 2026 19:22 | Signed by GitHub |
 | Expert labels committed | 100dca8 | 21 Oct 2026 16:59 | Signed by GitHub |
-| r10 stage 2 run and results committed | 88107c1 | 21 Oct 2026 17:12 | `git diff a5788aa 88107c1 -- src/04_revision/r10_decision_evaluation.py` is empty: r10 ran unchanged |
+| r10 stage 2 run and results committed | 88107c1 | 21 Oct 2026 17:12 | In this public clone `git diff 873c3a7 5761a88 -- src/04_revision/r10_decision_evaluation.py` is empty: r10 ran unchanged |
 
 The commit identifiers above are those of the original repository (public counterparts: a5788aa → 873c3a7,
 42c1b19 → f6dfd0e, ecee1dd → ca53cd2, 100dca8 → e349cc4, 88107c1 → 5761a88; all others in `docs/COMMIT_MAP.md`), which is kept unchanged as private
@@ -48,7 +48,7 @@ only on scenarios or raters not used to tune them.
 
 ## Immutable records to keep
 
-- The original repository, unchanged and private, with its GitHub-signed commits.
+- The original repository, unchanged and private, with its signed commits (verified by GitHub; the public copies are unsigned).
 - A Git bundle of the original repository (SHA-256 recorded in `docs/REPRODUCIBILITY.md`).
 - The form definitions and the submission records of every form, kept in the form account (they contain names
   and are not published); how long they are kept is to be set with the university's research ethics committee.

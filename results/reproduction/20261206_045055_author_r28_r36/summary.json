@@ -1,0 +1,49 @@
+{
+ "stamp": "20261206_045055",
+ "package": "commit 773801f with r35 of commit c95091d (local branch prep/point1-zenodo-dois, not published); 2026-12-06",
+ "environment": {
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1"
+ },
+ "datasets": {
+  "UNSW_NB15_training-set.csv": {
+   "size": 32117676,
+   "sha256": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6",
+   "matches_r23": "same content, other line endings",
+   "sha256_lf": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6"
+  },
+  "UNSW_NB15_testing-set.csv": {
+   "size": 15298467,
+   "sha256": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c",
+   "matches_r23": "same content, other line endings",
+   "sha256_lf": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c"
+  },
+  "cicids2017_cleaned.csv": null,
+  "balanced_7classes_500000_each.csv": null
+ },
+ "scripts": {
+  "r35_ciciot2023_family_holdout_report": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 2.9,
+     "sha256": "b66a47aeed274dcea3276c5c6c71ca5a12f025952744ddbcc73b89ea6b990ced"
+    },
+    {
+     "exit": 0,
+     "seconds": 2.1,
+     "sha256": "b66a47aeed274dcea3276c5c6c71ca5a12f025952744ddbcc73b89ea6b990ced"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "7715805fd95f8b58a1e1cd077907355386d11947fe8a664af5d0166bc9bf94f1"
+  }
+ },
+ "all_agree": true
+}

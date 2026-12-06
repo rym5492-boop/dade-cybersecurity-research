@@ -1,6 +1,6 @@
 # Reproduction report 20261123_190850
 
-- Run by: HP on khalid (Windows-11-10.0.26200-SP0)
+- Run by: the first author on his computer (Windows-11-10.0.26200-SP0)
 - Started: 2026-11-23T19:08:50
 - Python 3.14.7
 - numpy 2.5.2

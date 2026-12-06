@@ -1,30 +1,5 @@
 {
-  "individual_CR": {
-    "E1": {
-      "september": 0.3544,
-      "final": 0.0575
-    },
-    "E2": {
-      "september": 0.1061,
-      "final": 0.0053
-    },
-    "E3": {
-      "september": 0.0,
-      "final": 0.134
-    },
-    "E4": {
-      "september": 0.0786,
-      "final": 0.0786
-    },
-    "E5": {
-      "september": 0.9134,
-      "final": 0.0747
-    },
-    "E6": {
-      "september": 0.2325,
-      "final": 0.0957
-    }
-  },
+  "individual_CR": {},
   "loeo_DADE_with_E3_ahp": {
     "n": 120,
     "exact_agreement": 0.75,

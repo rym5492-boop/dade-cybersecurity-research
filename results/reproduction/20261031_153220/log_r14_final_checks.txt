@@ -1,27 +1,27 @@
 Saved results\revision\r14_final_checks.json
 {
  "individual_CR": {
-  "E1": {
+[individual expert values removed from the public version]
    "september": 0.3544,
    "final": 0.0575
   },
-  "E2": {
+[individual expert values removed from the public version]
    "september": 0.1061,
    "final": 0.0053
   },
-  "E3": {
+[individual expert values removed from the public version]
    "september": 0.0,
    "final": 0.134
   },
-  "E4": {
+[individual expert values removed from the public version]
    "september": 0.0786,
    "final": 0.0786
   },
-  "E5": {
+[individual expert values removed from the public version]
    "september": 0.9134,
    "final": 0.0747
   },
-  "E6": {
+[individual expert values removed from the public version]
    "september": 0.2325,
    "final": 0.0957
   }

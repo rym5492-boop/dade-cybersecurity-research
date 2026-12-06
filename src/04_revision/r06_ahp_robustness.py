@@ -116,17 +116,22 @@ out["expert_bootstrap_AIJ"] = {
     "probability_in_top_3": {c: round(float((ranks[:, i] <= 2).mean()), 3) for i, c in enumerate(C)},
 }
 
-# Projected effect of the targeted revision forms (if the suggested consistent values are accepted)
+# Projected effect of the targeted revision forms (if the suggested consistent values are accepted).
+# Corrected on 6 December 2026: the suggestions are applied to the September answers they were made for. The earlier
+# version applied them to the final answers, which already hold the accepted suggestions, so "CR_before" was the final
+# CR and the projected CR equalled it (finding F-149); no result reported in the thesis came from this block.
+orig = D["pairwise_responses_original_sept2026"]
 suggested = {"E1": {7: 5, 18: 5, 17: 5, 2: 4, 1: 4, 12: 5},
              "E2": {7: 5, 18: 5, 2: 5},
              "E6": {19: 5, 15: 5, 17: 6}}
 proj = {}
 for e, changes in suggested.items():
-    r = list(resp[e])
+    r = list(orig[e])
     for q, v in changes.items():
         r[q - 1] = v
-    proj[e] = {"CR_before": round(cr_gm(mats[e]), 4), "CR_if_suggestions_accepted": round(cr_gm(to_matrix(r)), 4),
-               "questions_sent": sorted(changes)}
+    proj[e] = {"CR_september": round(cr_gm(to_matrix(orig[e])), 4),
+               "CR_if_suggestions_accepted": round(cr_gm(to_matrix(r)), 4),
+               "CR_final": round(cr_gm(mats[e]), 4), "questions_sent": sorted(changes)}
 out["projected_targeted_revision_effect"] = proj
 
 save_json(out, "r06_ahp_robustness.json")

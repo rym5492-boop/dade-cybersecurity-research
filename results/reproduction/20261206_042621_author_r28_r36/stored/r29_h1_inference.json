@@ -1,0 +1,632 @@
+{
+ "n_labels": 120,
+ "experts": [
+  "E1",
+  "E2",
+  "E3",
+  "E4",
+  "E5",
+  "E6"
+ ],
+ "n_boot": 4000,
+ "seed": 42,
+ "point_loeo": {
+  "DADE_AHP": {
+   "quadratic_kappa": 0.7425,
+   "mean_cost": 0.6,
+   "high_recall": 0.7344
+  },
+  "B1_ML_only": {
+   "quadratic_kappa": 0.3178,
+   "mean_cost": 0.6083,
+   "high_recall": 0.8906
+  },
+  "B2_equal_weight": {
+   "quadratic_kappa": 0.7411,
+   "mean_cost": 0.5833,
+   "high_recall": 0.7344
+  },
+  "B3_BIA_only": {
+   "quadratic_kappa": 0.5455,
+   "mean_cost": 1.2833,
+   "high_recall": 0.4844
+  },
+  "B4_severity_x_impact": {
+   "quadratic_kappa": 0.6983,
+   "mean_cost": 0.7417,
+   "high_recall": 0.7656
+  },
+  "B5_ML_x_impact": {
+   "quadratic_kappa": 0.7114,
+   "mean_cost": 0.4167,
+   "high_recall": 0.9219
+  }
+ },
+ "DADE_minus_baseline_scenario_cluster": {
+  "B1_ML_only": {
+   "quadratic_kappa": {
+    "diff": 0.4247,
+    "ci95": [
+     0.1762,
+     0.6467
+    ],
+    "ci99_bonferroni_5": [
+     0.0996,
+     0.7194
+    ],
+    "ci99_75_bonferroni_20": [
+     0.0331,
+     0.7507
+    ]
+   },
+   "mean_cost": {
+    "diff": -0.0083,
+    "ci95": [
+     -0.3167,
+     0.325
+    ],
+    "ci99_bonferroni_5": [
+     -0.3917,
+     0.45
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.4417,
+     0.525
+    ]
+   },
+   "high_recall": {
+    "diff": -0.1562,
+    "ci95": [
+     -0.359,
+     0.0299
+    ],
+    "ci99_bonferroni_5": [
+     -0.4314,
+     0.082
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.4655,
+     0.125
+    ]
+   }
+  },
+  "B2_equal_weight": {
+   "quadratic_kappa": {
+    "diff": 0.0014,
+    "ci95": [
+     -0.0555,
+     0.0649
+    ],
+    "ci99_bonferroni_5": [
+     -0.0751,
+     0.0908
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.1004,
+     0.1182
+    ]
+   },
+   "mean_cost": {
+    "diff": 0.0167,
+    "ci95": [
+     -0.0583,
+     0.1167
+    ],
+    "ci99_bonferroni_5": [
+     -0.075,
+     0.1583
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.0917,
+     0.2
+    ]
+   },
+   "high_recall": {
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci99_bonferroni_5": [
+     0.0,
+     0.0
+    ],
+    "ci99_75_bonferroni_20": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "B3_BIA_only": {
+   "quadratic_kappa": {
+    "diff": 0.197,
+    "ci95": [
+     0.079,
+     0.32
+    ],
+    "ci99_bonferroni_5": [
+     0.0443,
+     0.3552
+    ],
+    "ci99_75_bonferroni_20": [
+     0.0302,
+     0.3772
+    ]
+   },
+   "mean_cost": {
+    "diff": -0.6833,
+    "ci95": [
+     -1.1083,
+     -0.3167
+    ],
+    "ci99_bonferroni_5": [
+     -1.25,
+     -0.2083
+    ],
+    "ci99_75_bonferroni_20": [
+     -1.35,
+     -0.175
+    ]
+   },
+   "high_recall": {
+    "diff": 0.25,
+    "ci95": [
+     0.0615,
+     0.4557
+    ],
+    "ci99_bonferroni_5": [
+     0.0,
+     0.5263
+    ],
+    "ci99_75_bonferroni_20": [
+     0.0,
+     0.5714
+    ]
+   }
+  },
+  "B4_severity_x_impact": {
+   "quadratic_kappa": {
+    "diff": 0.0442,
+    "ci95": [
+     -0.0424,
+     0.1264
+    ],
+    "ci99_bonferroni_5": [
+     -0.0729,
+     0.156
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.1109,
+     0.1916
+    ]
+   },
+   "mean_cost": {
+    "diff": -0.1417,
+    "ci95": [
+     -0.4917,
+     0.2
+    ],
+    "ci99_bonferroni_5": [
+     -0.575,
+     0.3
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.6917,
+     0.35
+    ]
+   },
+   "high_recall": {
+    "diff": -0.0312,
+    "ci95": [
+     -0.2381,
+     0.1733
+    ],
+    "ci99_bonferroni_5": [
+     -0.3269,
+     0.2353
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.3962,
+     0.2985
+    ]
+   }
+  },
+  "B5_ML_x_impact": {
+   "quadratic_kappa": {
+    "diff": 0.0311,
+    "ci95": [
+     -0.0862,
+     0.1695
+    ],
+    "ci99_bonferroni_5": [
+     -0.1341,
+     0.223
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.165,
+     0.275
+    ]
+   },
+   "mean_cost": {
+    "diff": 0.1833,
+    "ci95": [
+     -0.0333,
+     0.4252
+    ],
+    "ci99_bonferroni_5": [
+     -0.1,
+     0.525
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.1334,
+     0.6167
+    ]
+   },
+   "high_recall": {
+    "diff": -0.1875,
+    "ci95": [
+     -0.3636,
+     -0.0441
+    ],
+    "ci99_bonferroni_5": [
+     -0.434,
+     -0.0231
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.4773,
+     0.0
+    ]
+   }
+  }
+ },
+ "DADE_minus_baseline_two_way": {
+  "B1_ML_only": {
+   "quadratic_kappa": {
+    "diff": 0.4247,
+    "ci95": [
+     0.0544,
+     0.804
+    ],
+    "ci99_bonferroni_5": [
+     -0.063,
+     0.9424
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.1418,
+     1.0045
+    ]
+   },
+   "mean_cost": {
+    "diff": -0.0083,
+    "ci95": [
+     -0.525,
+     0.5847
+    ],
+    "ci99_bonferroni_5": [
+     -0.703,
+     0.8109
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.8109,
+     0.9444
+    ]
+   },
+   "high_recall": {
+    "diff": -0.1562,
+    "ci95": [
+     -0.4348,
+     0.1011
+    ],
+    "ci99_bonferroni_5": [
+     -0.5313,
+     0.1964
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.6079,
+     0.25
+    ]
+   }
+  },
+  "B2_equal_weight": {
+   "quadratic_kappa": {
+    "diff": 0.0014,
+    "ci95": [
+     -0.0809,
+     0.0817
+    ],
+    "ci99_bonferroni_5": [
+     -0.121,
+     0.1299
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.1497,
+     0.1708
+    ]
+   },
+   "mean_cost": {
+    "diff": 0.0167,
+    "ci95": [
+     -0.0702,
+     0.1607
+    ],
+    "ci99_bonferroni_5": [
+     -0.1077,
+     0.2521
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.1356,
+     0.3015
+    ]
+   },
+   "high_recall": {
+    "diff": 0.0,
+    "ci95": [
+     0.0,
+     0.0
+    ],
+    "ci99_bonferroni_5": [
+     0.0,
+     0.0
+    ],
+    "ci99_75_bonferroni_20": [
+     0.0,
+     0.0
+    ]
+   }
+  },
+  "B3_BIA_only": {
+   "quadratic_kappa": {
+    "diff": 0.197,
+    "ci95": [
+     0.0504,
+     0.3525
+    ],
+    "ci99_bonferroni_5": [
+     0.0119,
+     0.4002
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.01,
+     0.4404
+    ]
+   },
+   "mean_cost": {
+    "diff": -0.6833,
+    "ci95": [
+     -1.1667,
+     -0.2807
+    ],
+    "ci99_bonferroni_5": [
+     -1.3333,
+     -0.1583
+    ],
+    "ci99_75_bonferroni_20": [
+     -1.4574,
+     -0.064
+    ]
+   },
+   "high_recall": {
+    "diff": 0.25,
+    "ci95": [
+     0.0484,
+     0.5
+    ],
+    "ci99_bonferroni_5": [
+     0.0,
+     0.6154
+    ],
+    "ci99_75_bonferroni_20": [
+     0.0,
+     0.6607
+    ]
+   }
+  },
+  "B4_severity_x_impact": {
+   "quadratic_kappa": {
+    "diff": 0.0442,
+    "ci95": [
+     -0.1338,
+     0.198
+    ],
+    "ci99_bonferroni_5": [
+     -0.2383,
+     0.2653
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.276,
+     0.2976
+    ]
+   },
+   "mean_cost": {
+    "diff": -0.1417,
+    "ci95": [
+     -0.5852,
+     0.3033
+    ],
+    "ci99_bonferroni_5": [
+     -0.7459,
+     0.4631
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.8418,
+     0.5878
+    ]
+   },
+   "high_recall": {
+    "diff": -0.0312,
+    "ci95": [
+     -0.2728,
+     0.22
+    ],
+    "ci99_bonferroni_5": [
+     -0.3654,
+     0.3056
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.4308,
+     0.3864
+    ]
+   }
+  },
+  "B5_ML_x_impact": {
+   "quadratic_kappa": {
+    "diff": 0.0311,
+    "ci95": [
+     -0.1387,
+     0.2173
+    ],
+    "ci99_bonferroni_5": [
+     -0.219,
+     0.316
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.2831,
+     0.3817
+    ]
+   },
+   "mean_cost": {
+    "diff": 0.1833,
+    "ci95": [
+     -0.1167,
+     0.5812
+    ],
+    "ci99_bonferroni_5": [
+     -0.1917,
+     0.75
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.2501,
+     0.9298
+    ]
+   },
+   "high_recall": {
+    "diff": -0.1875,
+    "ci95": [
+     -0.4,
+     -0.0317
+    ],
+    "ci99_bonferroni_5": [
+     -0.4884,
+     0.0
+    ],
+    "ci99_75_bonferroni_20": [
+     -0.5405,
+     0.0
+    ]
+   }
+  }
+ },
+ "H1_kappa_difference_leaving_out_each_expert": {},
+ "A3_in_sample_best_cutoffs": {
+  "B1_ML_only": {
+   "cutoffs_high_low": [
+    0.71,
+    0.52
+   ],
+   "quadratic_kappa": 0.4884,
+   "mean_cost": 0.85,
+   "levels_output": {
+    "Low": 24,
+    "Medium": 24,
+    "High": 72
+   }
+  },
+  "DADE_AHP": {
+   "cutoffs_high_low": [
+    0.48,
+    0.32
+   ],
+   "quadratic_kappa": 0.797,
+   "mean_cost": 0.3167,
+   "levels_output": {
+    "Low": 21,
+    "Medium": 22,
+    "High": 77
+   }
+  },
+  "fixed_cutoffs_0.66_0.33": {
+   "B1_ML_only": {
+    "quadratic_kappa": 0.3178,
+    "mean_cost": 0.6083,
+    "high_recall": 0.8906
+   },
+   "DADE_AHP": {
+    "quadratic_kappa": 0.7425,
+    "mean_cost": 0.6,
+    "high_recall": 0.7344
+   }
+  },
+  "lowest_MLS_shown": 0.338,
+  "B1_levels_with_fixed_cutoffs": {
+   "Low": 0,
+   "Medium": 32,
+   "High": 88
+  },
+  "expert_label_counts": {
+   "Low": 21,
+   "Medium": 35,
+   "High": 64
+  }
+ },
+ "A3_held_out_tuning_from_r18_S2": {
+  "DADE_AHP": {
+   "FIXED": {
+    "quadratic_kappa": 0.7425,
+    "mean_cost": 0.6
+   },
+   "COST": {
+    "quadratic_kappa": 0.7065,
+    "mean_cost": 0.4393
+   },
+   "RECALL90": {
+    "quadratic_kappa": 0.7728,
+    "mean_cost": 0.3997
+   },
+   "NESTED": {
+    "quadratic_kappa": 0.7474,
+    "mean_cost": 0.411
+   }
+  },
+  "B1_ML_only": {
+   "FIXED": {
+    "quadratic_kappa": 0.3178,
+    "mean_cost": 0.6083
+   },
+   "COST": {
+    "quadratic_kappa": 0.152,
+    "mean_cost": 0.7525
+   },
+   "RECALL90": {
+    "quadratic_kappa": 0.3324,
+    "mean_cost": 0.6688
+   },
+   "NESTED": {
+    "quadratic_kappa": 0.2033,
+    "mean_cost": 0.6672
+   }
+  },
+  "B5_ML_x_impact": {
+   "FIXED": {
+    "quadratic_kappa": 0.7114,
+    "mean_cost": 0.4167
+   },
+   "COST": {
+    "quadratic_kappa": 0.7322,
+    "mean_cost": 0.4386
+   },
+   "RECALL90": {
+    "quadratic_kappa": 0.671,
+    "mean_cost": 0.6157
+   },
+   "NESTED": {
+    "quadratic_kappa": 0.7105,
+    "mean_cost": 0.4196
+   }
+  }
+ },
+ "notes": [
+  "Exploratory, added after the academic review of December 2026.",
+  "Two-way bootstrap: incomplete crossed design (each expert labelled 20 of 30 scenarios).",
+  "In-sample best cut-offs are an upper bound for both rules; r18 gives held-out tuning."
+ ]
+}

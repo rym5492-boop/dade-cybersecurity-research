@@ -1,0 +1,138 @@
+{
+ "a_position": {
+  "share_High_by_position": {
+   "first": 0.55,
+   "second": 0.5167
+  },
+  "agreement_with_others_consensus_by_position": {
+   "first": 0.6333,
+   "second": 0.7
+  },
+  "within_scenario_difference_first_minus_second": {
+   "share_High": {
+    "mean": 0.0333,
+    "ci95": [
+     -0.1167,
+     0.1833
+    ]
+   },
+   "agreement_with_consensus": {
+    "mean": -0.0667,
+    "ci95": [
+     -0.1833,
+     0.05
+    ]
+   }
+  }
+ },
+ "b_without_E3_labels": {
+  "n_labels": 100,
+  "point": {
+   "DADE_AHP": {
+    "quadratic_kappa": 0.7787,
+    "mean_cost": 0.48,
+    "high_recall": 0.7917
+   },
+   "B1_ML_only": {
+    "quadratic_kappa": 0.3521,
+    "mean_cost": 0.59,
+    "high_recall": 0.9167
+   },
+   "B2_equal_weight": {
+    "quadratic_kappa": 0.7647,
+    "mean_cost": 0.48,
+    "high_recall": 0.7917
+   },
+   "B4_severity_x_impact": {
+    "quadratic_kappa": 0.7364,
+    "mean_cost": 0.63,
+    "high_recall": 0.8125
+   },
+   "B5_ML_x_impact": {
+    "quadratic_kappa": 0.7417,
+    "mean_cost": 0.34,
+    "high_recall": 0.9792
+   }
+  },
+  "DADE_minus_baseline_cluster_bootstrap": {
+   "B1_ML_only": {
+    "quadratic_kappa": {
+     "diff": 0.4273,
+     "ci95": [
+      0.2286,
+      0.6404
+     ]
+    },
+    "mean_cost": {
+     "diff": -0.1126,
+     "ci95": [
+      -0.3738,
+      0.1486
+     ]
+    },
+    "high_recall": {
+     "diff": -0.122,
+     "ci95": [
+      -0.3171,
+      0.0477
+     ]
+    }
+   },
+   "B4_severity_x_impact": {
+    "quadratic_kappa": {
+     "diff": 0.0422,
+     "ci95": [
+      -0.0327,
+      0.1246
+     ]
+    },
+    "mean_cost": {
+     "diff": -0.1546,
+     "ci95": [
+      -0.4748,
+      0.1387
+     ]
+    },
+    "high_recall": {
+     "diff": -0.018,
+     "ci95": [
+      -0.2308,
+      0.1965
+     ]
+    }
+   },
+   "B5_ML_x_impact": {
+    "quadratic_kappa": {
+     "diff": 0.042,
+     "ci95": [
+      -0.0432,
+      0.1601
+     ]
+    },
+    "mean_cost": {
+     "diff": 0.1358,
+     "ci95": [
+      -0.0412,
+      0.3333
+     ]
+    },
+    "high_recall": {
+     "diff": -0.186,
+     "ci95": [
+      -0.3618,
+      -0.0408
+     ]
+    }
+   }
+  }
+ },
+ "E3_label_distribution": {
+  "High": 16,
+  "Medium": 2,
+  "Low": 2
+ },
+ "notes": [
+  "Exploratory, added after the academic review of December 2026.",
+  "Two raters per scenario and position: the position comparison has low power."
+ ]
+}

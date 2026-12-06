@@ -1,0 +1,53 @@
+{
+  "n_raters": 4,
+  "n_scenarios": 30,
+  "panel_profile": {
+    "field_counts": {
+      "Cybersecurity": 2,
+      "IT/Networks": 2
+    },
+    "experience_years_counts": {
+      "8-15": 4
+    },
+    "sector_counts": {
+      "Government": 4
+    }
+  },
+  "alpha_all_raters": {
+    "alpha": 0.4879,
+    "ci95": [
+      0.2606,
+      0.6668
+    ]
+  },
+  "reference_label_distribution": {
+    "Low": 3,
+    "Medium": 10,
+    "High": 17
+  },
+  "vote_patterns": {
+    "strict_majority": 21,
+    "tie->higher": 7,
+    "plurality_2-1-1": 2
+  },
+  "plurality_2-1-1_scenarios": [
+    "C04",
+    "C06"
+  ],
+  "tie_2-2_scenarios": [
+    "A03",
+    "A05",
+    "B02",
+    "B03",
+    "B04",
+    "C02",
+    "C08"
+  ],
+  "unanimous_scenarios": 12,
+  "sensitivity_not_preregistered": {
+    "median_rule_differs_from_prereg_rule": [],
+    "alpha_leave_one_rater_out": {},
+    "rater_label_distribution": {},
+    "pairwise": {}
+  }
+}

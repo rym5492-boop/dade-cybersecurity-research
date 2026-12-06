@@ -1,0 +1,16 @@
+{
+ "about": "SHA-256 of the two third-party CIC files as used for the thesis, recorded on the first author's computer",
+ "recorded": "2026-12-06",
+ "files": {
+  "cicids2017_cleaned.csv": {
+   "bytes": 717247573,
+   "lines": 2520752,
+   "sha256": "0ce5a39edffcde3fce59d0dc4aabc9b1f6acab2c626fd7163be9c694f224c292"
+  },
+  "balanced_7classes_500000_each.csv": {
+   "bytes": 943971925,
+   "lines": 2878963,
+   "sha256": "e09635e13f7562d0d2ecdbb06717fc2066ce1ffd36f34c7c52638eeb78e7be20"
+  }
+ }
+}

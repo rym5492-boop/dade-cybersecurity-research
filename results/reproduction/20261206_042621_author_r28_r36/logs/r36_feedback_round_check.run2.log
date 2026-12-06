@@ -1,0 +1,164 @@
+{
+[individual expert values removed from the public version]
+  "CR_september": 0.3544,
+  "CR_final": 0.0575,
+  "pairs_shown": 6,
+  "fewest_changes_needed": 4,
+  "search": {
+   "1": {
+    "lowest_CR": 0.269,
+    "solutions_with_CR_le_0.10": 0
+   },
+   "2": {
+    "lowest_CR": 0.1906,
+    "solutions_with_CR_le_0.10": 0
+   },
+   "3": {
+    "lowest_CR": 0.1472,
+    "solutions_with_CR_le_0.10": 0
+   },
+   "4": {
+    "lowest_CR": 0.079,
+    "solutions_with_CR_le_0.10": 52
+   }
+  },
+  "per_pair": {
+   "Q1 TS-AC": {
+    "september": 2,
+    "suggested": 4,
+    "CR_with_suggested_alone": 0.3115,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.2934,
+    "rank_among_21_by_abs_ln_e": 3
+   },
+   "Q2 TS-BI": {
+    "september": 2,
+    "suggested": 4,
+    "CR_with_suggested_alone": 0.3297,
+    "value_with_lowest_CR_alone": 4,
+    "lowest_CR_alone": 0.3297,
+    "rank_among_21_by_abs_ln_e": 6
+   },
+   "Q7 AC-BI": {
+    "september": 2,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.269,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.269,
+    "rank_among_21_by_abs_ln_e": 1
+   },
+   "Q12 BI-HI": {
+    "september": 3,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.334,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.334,
+    "rank_among_21_by_abs_ln_e": 9
+   },
+   "Q17 HI-RPO": {
+    "september": 7,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.3057,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.3057,
+    "rank_among_21_by_abs_ln_e": 4
+   },
+   "Q18 HI-MLS": {
+    "september": 7,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.3057,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.3057,
+    "rank_among_21_by_abs_ln_e": 5
+   }
+  }
+ },
+[individual expert values removed from the public version]
+  "CR_september": 0.1061,
+  "CR_final": 0.0053,
+  "pairs_shown": 3,
+  "fewest_changes_needed": 1,
+  "search": {
+   "1": {
+    "lowest_CR": 0.062,
+    "solutions_with_CR_le_0.10": 13
+   }
+  },
+  "per_pair": {
+   "Q2 TS-BI": {
+    "september": 4,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.0798,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.0798,
+    "rank_among_21_by_abs_ln_e": 3
+   },
+   "Q7 AC-BI": {
+    "september": 7,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.062,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.062,
+    "rank_among_21_by_abs_ln_e": 1
+   },
+   "Q18 HI-MLS": {
+    "september": 7,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.0638,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.0638,
+    "rank_among_21_by_abs_ln_e": 2
+   }
+  }
+ },
+[individual expert values removed from the public version]
+  "CR_september": 0.2325,
+  "CR_final": 0.0957,
+  "pairs_shown": 3,
+  "fewest_changes_needed": 3,
+  "search": {
+   "1": {
+    "lowest_CR": 0.1512,
+    "solutions_with_CR_le_0.10": 0
+   },
+   "2": {
+    "lowest_CR": 0.1049,
+    "solutions_with_CR_le_0.10": 0
+   },
+   "3": {
+    "lowest_CR": 0.0818,
+    "solutions_with_CR_le_0.10": 40
+   }
+  },
+  "per_pair": {
+   "Q15 BI-MLS": {
+    "september": 4,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.1908,
+    "value_with_lowest_CR_alone": 6,
+    "lowest_CR_alone": 0.1861,
+    "rank_among_21_by_abs_ln_e": 2
+   },
+   "Q17 HI-RPO": {
+    "september": 7,
+    "suggested": 6,
+    "CR_with_suggested_alone": 0.2262,
+    "value_with_lowest_CR_alone": 6,
+    "lowest_CR_alone": 0.2262,
+    "rank_among_21_by_abs_ln_e": 12
+   },
+   "Q19 RTO-RPO": {
+    "september": 8,
+    "suggested": 5,
+    "CR_with_suggested_alone": 0.1512,
+    "value_with_lowest_CR_alone": 5,
+    "lowest_CR_alone": 0.1512,
+    "rank_among_21_by_abs_ln_e": 1
+   }
+  }
+ },
+ "notes": [
+  "Exploratory, added after the academic review of December 2026; descriptive check of the feedback round.",
+  "The review forms called each suggested value the most consistent with the expert's other answers."
+ ]
+}

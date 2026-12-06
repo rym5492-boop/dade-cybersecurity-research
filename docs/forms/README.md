@@ -10,3 +10,7 @@ that the three review forms quoted each expert's own earlier answer, which is al
 in `data/ahp_expert_judgments_anonymized.json`.
 
 SHA-256: 14e3947335a3c2a60914e9ab4baf544cad94b3bdde331a058b5f086991c2215e
+
+**Release v2.2.0:** the PDF is not part of this release, because its three review forms quote each expert's own earlier
+answers. It is in the earlier releases and, as Appendix F, in the thesis; the consent statements are summarized in
+thesis Table F.11.

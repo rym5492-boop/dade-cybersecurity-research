@@ -1,0 +1,338 @@
+{
+ "weights": {
+  "TS": 0.2365,
+  "AC": 0.1832,
+  "BI": 0.2346,
+  "HI": 0.0612,
+  "RTO": 0.0944,
+  "RPO": 0.079,
+  "MLS": 0.1111
+ },
+ "business_part_by_profile": {
+  "P1": 0.6034,
+  "P2": 0.5921,
+  "P3": 0.4556,
+  "P4": 0.2956,
+  "P5": 0.1676,
+  "P6": 0.0367
+ },
+ "n_test_flows": 82332,
+ "attack_share_in_test_file": 0.5506,
+ "A4_alert_load": {
+  "alert_cutoff_0.5": {
+   "cutoff": 0.5,
+   "alert_recall": 0.9866,
+   "alert_false_positive_rate": 0.2861,
+   "by_profile": {
+    "P1": {
+     "attacks": {
+      "n": 44725,
+      "Low": 0.0,
+      "Medium": 0.0,
+      "High": 1.0
+     },
+     "false_alarms": {
+      "n": 10587,
+      "Low": 0.0,
+      "Medium": 0.0,
+      "High": 1.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": 0.7752,
+      "0.1": 0.277,
+      "0.05": 0.1536,
+      "0.01": 0.0337
+     },
+     "false_High_per_true_High_at_1pct": 28.7
+    },
+    "P2": {
+     "attacks": {
+      "n": 44725,
+      "Low": 0.0,
+      "Medium": 0.0003,
+      "High": 0.9997
+     },
+     "false_alarms": {
+      "n": 10587,
+      "Low": 0.0,
+      "Medium": 0.0032,
+      "High": 0.9968
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": 0.7757,
+      "0.1": 0.2776,
+      "0.05": 0.154,
+      "0.01": 0.0338
+     },
+     "false_High_per_true_High_at_1pct": 28.6
+    },
+    "P3": {
+     "attacks": {
+      "n": 44725,
+      "Low": 0.0,
+      "Medium": 0.098,
+      "High": 0.902
+     },
+     "false_alarms": {
+      "n": 10587,
+      "Low": 0.0,
+      "Medium": 0.8449,
+      "High": 0.1551
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": 0.9525,
+      "0.1": 0.6902,
+      "0.05": 0.5135,
+      "0.01": 0.1684
+     },
+     "false_High_per_true_High_at_1pct": 4.9
+    },
+    "P4": {
+     "attacks": {
+      "n": 44725,
+      "Low": 0.0,
+      "Medium": 1.0,
+      "High": 0.0
+     },
+     "false_alarms": {
+      "n": 10587,
+      "Low": 0.0,
+      "Medium": 1.0,
+      "High": 0.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": null,
+      "0.1": null,
+      "0.05": null,
+      "0.01": null
+     },
+     "false_High_per_true_High_at_1pct": null
+    },
+    "P5": {
+     "attacks": {
+      "n": 44725,
+      "Low": 0.0259,
+      "Medium": 0.9741,
+      "High": 0.0
+     },
+     "false_alarms": {
+      "n": 10587,
+      "Low": 0.4645,
+      "Medium": 0.5355,
+      "High": 0.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": null,
+      "0.1": null,
+      "0.05": null,
+      "0.01": null
+     },
+     "false_High_per_true_High_at_1pct": null
+    },
+    "P6": {
+     "attacks": {
+      "n": 44725,
+      "Low": 0.6942,
+      "Medium": 0.3058,
+      "High": 0.0
+     },
+     "false_alarms": {
+      "n": 10587,
+      "Low": 0.9429,
+      "Medium": 0.0571,
+      "High": 0.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": null,
+      "0.1": null,
+      "0.05": null,
+      "0.01": null
+     },
+     "false_High_per_true_High_at_1pct": null
+    }
+   }
+  },
+  "alert_cutoff_validation_fpr1pct": {
+   "cutoff": 0.9123,
+   "alert_recall": 0.9059,
+   "alert_false_positive_rate": 0.0324,
+   "by_profile": {
+    "P1": {
+     "attacks": {
+      "n": 41066,
+      "Low": 0.0,
+      "Medium": 0.0,
+      "High": 1.0
+     },
+     "false_alarms": {
+      "n": 1199,
+      "Low": 0.0,
+      "Medium": 0.0,
+      "High": 1.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": 0.9655,
+      "0.1": 0.7565,
+      "0.05": 0.5954,
+      "0.01": 0.2202
+     },
+     "false_High_per_true_High_at_1pct": 3.5
+    },
+    "P2": {
+     "attacks": {
+      "n": 41066,
+      "Low": 0.0,
+      "Medium": 0.0,
+      "High": 1.0
+     },
+     "false_alarms": {
+      "n": 1199,
+      "Low": 0.0,
+      "Medium": 0.0,
+      "High": 1.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": 0.9655,
+      "0.1": 0.7565,
+      "0.05": 0.5954,
+      "0.01": 0.2202
+     },
+     "false_High_per_true_High_at_1pct": 3.5
+    },
+    "P3": {
+     "attacks": {
+      "n": 41066,
+      "Low": 0.0,
+      "Medium": 0.039,
+      "High": 0.961
+     },
+     "false_alarms": {
+      "n": 1199,
+      "Low": 0.0,
+      "Medium": 0.5379,
+      "High": 0.4621
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": 0.9831,
+      "0.1": 0.866,
+      "0.05": 0.7537,
+      "0.01": 0.37
+     },
+     "false_High_per_true_High_at_1pct": 1.7
+    },
+    "P4": {
+     "attacks": {
+      "n": 41066,
+      "Low": 0.0,
+      "Medium": 1.0,
+      "High": 0.0
+     },
+     "false_alarms": {
+      "n": 1199,
+      "Low": 0.0,
+      "Medium": 1.0,
+      "High": 0.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": null,
+      "0.1": null,
+      "0.05": null,
+      "0.01": null
+     },
+     "false_High_per_true_High_at_1pct": null
+    },
+    "P5": {
+     "attacks": {
+      "n": 41066,
+      "Low": 0.0,
+      "Medium": 1.0,
+      "High": 0.0
+     },
+     "false_alarms": {
+      "n": 1199,
+      "Low": 0.0,
+      "Medium": 1.0,
+      "High": 0.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": null,
+      "0.1": null,
+      "0.05": null,
+      "0.01": null
+     },
+     "false_High_per_true_High_at_1pct": null
+    },
+    "P6": {
+     "attacks": {
+      "n": 41066,
+      "Low": 0.6764,
+      "Medium": 0.3236,
+      "High": 0.0
+     },
+     "false_alarms": {
+      "n": 1199,
+      "Low": 0.7581,
+      "Medium": 0.2419,
+      "High": 0.0
+     },
+     "high_queue_precision_by_attack_share": {
+      "0.5": null,
+      "0.1": null,
+      "0.05": null,
+      "0.01": null
+     },
+     "false_High_per_true_High_at_1pct": null
+    }
+   }
+  }
+ },
+ "A6_discrimination_among_alerts": {
+  "flows_with_MLS_ge_0.0": {
+   "cutoff": 0.0,
+   "n": 82332,
+   "attack_share": 0.5506,
+   "ROC_AUC": {
+    "MLS": 0.985,
+    "TS": 0.9455,
+    "detector_part_of_DPS": 0.963
+   },
+   "average_precision": {
+    "MLS": 0.988,
+    "detector_part_of_DPS": 0.9523
+   }
+  },
+  "flows_with_MLS_ge_0.5": {
+   "cutoff": 0.5,
+   "n": 55312,
+   "attack_share": 0.8086,
+   "ROC_AUC": {
+    "MLS": 0.9635,
+    "TS": 0.858,
+    "detector_part_of_DPS": 0.8885
+   },
+   "average_precision": {
+    "MLS": 0.9909,
+    "detector_part_of_DPS": 0.9552
+   }
+  },
+  "flows_with_MLS_ge_validation_fpr1pct": {
+   "cutoff": 0.9123,
+   "n": 42265,
+   "attack_share": 0.9716,
+   "ROC_AUC": {
+    "MLS": 0.9627,
+    "TS": 0.6859,
+    "detector_part_of_DPS": 0.6999
+   },
+   "average_precision": {
+    "MLS": 0.9986,
+    "detector_part_of_DPS": 0.9793
+   }
+  }
+ },
+ "notes": [
+  "Exploratory, added after the academic review of December 2026; stored outputs only.",
+  "Precision at a given attack share reweights the attack and benign rows of the test file; it assumes the detector's behaviour on each class does not change with the share.",
+  "Profiles P1-P6 are the hypothetical business profiles of the scenarios."
+ ]
+}

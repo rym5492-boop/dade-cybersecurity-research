@@ -1,0 +1,344 @@
+{
+ "calibration_split_attack_share": 0.6806,
+ "scenario_scores_vs_test_file": {
+  "A01": {
+   "MLS_shown": 0.919,
+   "test_flows_with_this_score": 642,
+   "attack_share_among_them": 0.704
+  },
+  "A02": {
+   "MLS_shown": 0.996,
+   "test_flows_with_this_score": 3094,
+   "attack_share_among_them": 0.989
+  },
+  "A03": {
+   "MLS_shown": 1.0,
+   "test_flows_with_this_score": 24883,
+   "attack_share_among_them": 1.0
+  },
+  "A04": {
+   "MLS_shown": 0.813,
+   "test_flows_with_this_score": 938,
+   "attack_share_among_them": 0.4446
+  },
+  "A05": {
+   "MLS_shown": 0.703,
+   "test_flows_with_this_score": 1587,
+   "attack_share_among_them": 0.2142
+  },
+  "A06": {
+   "MLS_shown": 1.0,
+   "test_flows_with_this_score": 24883,
+   "attack_share_among_them": 1.0
+  },
+  "A07": {
+   "MLS_shown": 0.914,
+   "test_flows_with_this_score": 1211,
+   "attack_share_among_them": 0.6168
+  },
+  "A08": {
+   "MLS_shown": 0.428,
+   "test_flows_with_this_score": 798,
+   "attack_share_among_them": 0.119
+  },
+  "A09": {
+   "MLS_shown": 1.0,
+   "test_flows_with_this_score": 24883,
+   "attack_share_among_them": 1.0
+  },
+  "A10": {
+   "MLS_shown": 0.801,
+   "test_flows_with_this_score": 2781,
+   "attack_share_among_them": 0.3193
+  },
+  "B01": {
+   "MLS_shown": 0.515,
+   "test_flows_with_this_score": 935,
+   "attack_share_among_them": 0.1476
+  },
+  "B02": {
+   "MLS_shown": 0.997,
+   "test_flows_with_this_score": 2526,
+   "attack_share_among_them": 0.9976
+  },
+  "B03": {
+   "MLS_shown": 0.338,
+   "test_flows_with_this_score": 416,
+   "attack_share_among_them": 0.0793
+  },
+  "B04": {
+   "MLS_shown": 0.996,
+   "test_flows_with_this_score": 3094,
+   "attack_share_among_them": 0.989
+  },
+  "B05": {
+   "MLS_shown": 0.801,
+   "test_flows_with_this_score": 2781,
+   "attack_share_among_them": 0.3193
+  },
+  "B06": {
+   "MLS_shown": 1.0,
+   "test_flows_with_this_score": 24883,
+   "attack_share_among_them": 1.0
+  },
+  "B07": {
+   "MLS_shown": 0.36,
+   "test_flows_with_this_score": 633,
+   "attack_share_among_them": 0.1122
+  },
+  "B08": {
+   "MLS_shown": 0.515,
+   "test_flows_with_this_score": 935,
+   "attack_share_among_them": 0.1476
+  },
+  "B09": {
+   "MLS_shown": 0.801,
+   "test_flows_with_this_score": 2781,
+   "attack_share_among_them": 0.3193
+  },
+  "B10": {
+   "MLS_shown": 0.703,
+   "test_flows_with_this_score": 1587,
+   "attack_share_among_them": 0.2142
+  },
+  "C01": {
+   "MLS_shown": 0.703,
+   "test_flows_with_this_score": 1587,
+   "attack_share_among_them": 0.2142
+  },
+  "C02": {
+   "MLS_shown": 0.572,
+   "test_flows_with_this_score": 890,
+   "attack_share_among_them": 0.1494
+  },
+  "C03": {
+   "MLS_shown": 0.882,
+   "test_flows_with_this_score": 1053,
+   "attack_share_among_them": 0.5423
+  },
+  "C04": {
+   "MLS_shown": 1.0,
+   "test_flows_with_this_score": 24883,
+   "attack_share_among_them": 1.0
+  },
+  "C05": {
+   "MLS_shown": 0.532,
+   "test_flows_with_this_score": 613,
+   "attack_share_among_them": 0.1419
+  },
+  "C06": {
+   "MLS_shown": 0.997,
+   "test_flows_with_this_score": 2526,
+   "attack_share_among_them": 0.9976
+  },
+  "C07": {
+   "MLS_shown": 0.958,
+   "test_flows_with_this_score": 1404,
+   "attack_share_among_them": 0.7906
+  },
+  "C08": {
+   "MLS_shown": 0.703,
+   "test_flows_with_this_score": 1587,
+   "attack_share_among_them": 0.2142
+  },
+  "C09": {
+   "MLS_shown": 0.411,
+   "test_flows_with_this_score": 744,
+   "attack_share_among_them": 0.1169
+  },
+  "C10": {
+   "MLS_shown": 0.813,
+   "test_flows_with_this_score": 938,
+   "attack_share_among_them": 0.4446
+  }
+ },
+ "scenarios_where_score_exceeds_observed_attack_share_by_more_than_0.10": 21,
+ "reliability_on_test_file_by_score_decile": [
+  {
+   "bin": [
+    0.0,
+    0.1
+   ],
+   "n": 21721,
+   "mean_score": 0.0011,
+   "attack_share": 0.0028
+  },
+  {
+   "bin": [
+    0.1,
+    0.2
+   ],
+   "n": 131,
+   "mean_score": 0.1708,
+   "attack_share": 0.1069
+  },
+  {
+   "bin": [
+    0.2,
+    0.3
+   ],
+   "n": 2557,
+   "mean_score": 0.2353,
+   "attack_share": 0.0962
+  },
+  {
+   "bin": [
+    0.3,
+    0.4
+   ],
+   "n": 1069,
+   "mean_score": 0.3509,
+   "attack_share": 0.0973
+  },
+  {
+   "bin": [
+    0.4,
+    0.5
+   ],
+   "n": 1542,
+   "mean_score": 0.4195,
+   "attack_share": 0.118
+  },
+  {
+   "bin": [
+    0.5,
+    0.6
+   ],
+   "n": 2453,
+   "mean_score": 0.5403,
+   "attack_share": 0.1488
+  },
+  {
+   "bin": [
+    0.6,
+    0.7
+   ],
+   "n": 2799,
+   "mean_score": 0.6597,
+   "attack_share": 0.1833
+  },
+  {
+   "bin": [
+    0.7,
+    0.8
+   ],
+   "n": 2251,
+   "mean_score": 0.7209,
+   "attack_share": 0.2146
+  },
+  {
+   "bin": [
+    0.8,
+    0.9
+   ],
+   "n": 5160,
+   "mean_score": 0.8248,
+   "attack_share": 0.4006
+  },
+  {
+   "bin": [
+    0.9,
+    1.0
+   ],
+   "n": 42649,
+   "mean_score": 0.9922,
+   "attack_share": 0.9683
+  }
+ ],
+ "base_rate_correction_of_scenario_scores": {
+  "0.1": {
+   "corrected_MLS_range": [
+    0.0259,
+    1.0
+   ],
+   "decisions_changed_of_30": {
+    "DADE_AHP": 4,
+    "B1_ML_only": 21,
+    "B2_equal_weight": 8,
+    "B5_ML_x_impact": 15
+   },
+   "DADE_vs_B2_disagree_of_30": 4,
+   "levels_after": {
+    "DADE_AHP": {
+     "Low": 7,
+     "Medium": 11,
+     "High": 12
+    },
+    "B1_ML_only": {
+     "Low": 18,
+     "Medium": 3,
+     "High": 9
+    },
+    "B5_ML_x_impact": {
+     "Low": 10,
+     "Medium": 11,
+     "High": 9
+    }
+   }
+  },
+  "0.05": {
+   "corrected_MLS_range": [
+    0.0125,
+    1.0
+   ],
+   "decisions_changed_of_30": {
+    "DADE_AHP": 5,
+    "B1_ML_only": 21,
+    "B2_equal_weight": 9,
+    "B5_ML_x_impact": 17
+   },
+   "DADE_vs_B2_disagree_of_30": 4,
+   "levels_after": {
+    "DADE_AHP": {
+     "Low": 7,
+     "Medium": 12,
+     "High": 11
+    },
+    "B1_ML_only": {
+     "Low": 20,
+     "Medium": 1,
+     "High": 9
+    },
+    "B5_ML_x_impact": {
+     "Low": 10,
+     "Medium": 13,
+     "High": 7
+    }
+   }
+  },
+  "0.01": {
+   "corrected_MLS_range": [
+    0.0024,
+    1.0
+   ],
+   "decisions_changed_of_30": {
+    "DADE_AHP": 5,
+    "B1_ML_only": 25,
+    "B2_equal_weight": 11,
+    "B5_ML_x_impact": 20
+   },
+   "DADE_vs_B2_disagree_of_30": 6,
+   "levels_after": {
+    "DADE_AHP": {
+     "Low": 7,
+     "Medium": 12,
+     "High": 11
+    },
+    "B1_ML_only": {
+     "Low": 21,
+     "Medium": 4,
+     "High": 5
+    },
+    "B5_ML_x_impact": {
+     "Low": 11,
+     "Medium": 14,
+     "High": 5
+    }
+   }
+  }
+ },
+ "notes": [
+  "Exploratory, added after the academic review of December 2026; stored outputs only.",
+  "Agreement with expert labels is not recomputed for corrected scores (labels were given with the uncorrected scores shown)."
+ ]
+}

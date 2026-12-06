@@ -322,7 +322,7 @@
       },
       "CICIDS2017 -> CICIoT2023": {
         "balanced_accuracy": 0.5,
-        "roc_auc": 0.4253
+        "roc_auc": 0.4256
       },
       "CICIoT2023 -> UNSW-NB15": {
         "balanced_accuracy": 0.5008,
@@ -357,6 +357,51 @@
       "CICIoT2023 -> CICIDS2017": {
         "balanced_accuracy": 0.3351,
         "roc_auc": 0.2924
+      }
+    }
+  },
+  "own_score_by_duration_unit": {
+    "how": "balanced accuracy of each dataset on its own held-out 30% (as the diagonal of r07), with the CICIoT2023 duration read as seconds (V0, must equal r07), milliseconds and microseconds; the unit changes which durations are clipped at 1e-6 s before bytes_per_s is computed, so the CICIoT2023 score can change",
+    "seconds": {
+      "UNSW-NB15": {
+        "balanced_accuracy": 0.9004,
+        "roc_auc": 0.9796
+      },
+      "CICIDS2017": {
+        "balanced_accuracy": 0.976,
+        "roc_auc": 0.9981
+      },
+      "CICIoT2023": {
+        "balanced_accuracy": 0.7364,
+        "roc_auc": 0.9164
+      }
+    },
+    "milliseconds": {
+      "UNSW-NB15": {
+        "balanced_accuracy": 0.9004,
+        "roc_auc": 0.9796
+      },
+      "CICIDS2017": {
+        "balanced_accuracy": 0.976,
+        "roc_auc": 0.9981
+      },
+      "CICIoT2023": {
+        "balanced_accuracy": 0.7373,
+        "roc_auc": 0.9166
+      }
+    },
+    "microseconds": {
+      "UNSW-NB15": {
+        "balanced_accuracy": 0.9004,
+        "roc_auc": 0.9796
+      },
+      "CICIDS2017": {
+        "balanced_accuracy": 0.976,
+        "roc_auc": 0.9981
+      },
+      "CICIoT2023": {
+        "balanced_accuracy": 0.7381,
+        "roc_auc": 0.9169
       }
     }
   }

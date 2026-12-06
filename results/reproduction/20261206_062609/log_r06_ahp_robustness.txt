@@ -1,0 +1,48 @@
+Saved results\revision\r06_ahp_robustness.json
+{
+[individual expert values removed from the public version]
+"CR_geometric_mean": 0.0575,
+"CR_eigenvalue": 0.058,
+"straight_lined_all_equal": false,
+"consistent_CR_le_0.10": true
+},
+[individual expert values removed from the public version]
+"CR_geometric_mean": 0.0053,
+"CR_eigenvalue": 0.0053,
+"straight_lined_all_equal": false,
+"consistent_CR_le_0.10": true
+},
+[individual expert values removed from the public version]
+"CR_geometric_mean": 0.134,
+"CR_eigenvalue": 0.1344,
+"straight_lined_all_equal": false,
+"consistent_CR_le_0.10": false
+},
+[individual expert values removed from the public version]
+"CR_geometric_mean": 0.0786,
+"CR_eigenvalue": 0.0789,
+"straight_lined_all_equal": false,
+"consistent_CR_le_0.10": true
+},
+[individual expert values removed from the public version]
+"CR_geometric_mean": 0.0747,
+"CR_eigenvalue": 0.0755,
+"straight_lined_all_equal": false,
+"consistent_CR_le_0.10": true
+},
+[individual expert values removed from the public version]
+"CR_geometric_mean": 0.0957,
+"CR_eigenvalue": 0.0961,
+"straight_lined_all_equal": false,
+"consistent_CR_le_0.10": true
+}
+}
+AIJ_all_six (paper)                           0.0184  ['TS', 'BI', 'AC', 'MLS', 'RTO', 'RPO', 'HI']  {'TS': 0.237, 'AC': 0.183, 'BI': 0.235, 'HI': 0.061, 'RTO': 0.094, 'RPO': 0.079, 'MLS': 0.111}
+AIJ_excluding_straight_liner []               0.0184  ['TS', 'BI', 'AC', 'MLS', 'RTO', 'RPO', 'HI']  {'TS': 0.237, 'AC': 0.183, 'BI': 0.235, 'HI': 0.061, 'RTO': 0.094, 'RPO': 0.079, 'MLS': 0.111}
+[individual expert values removed from the public version]
+[individual expert values removed from the public version]
+AIP_all_six                                   -       ['TS', 'BI', 'AC', 'MLS', 'RTO', 'RPO', 'HI']  {'TS': 0.237, 'AC': 0.183, 'BI': 0.235, 'HI': 0.061, 'RTO': 0.094, 'RPO': 0.079, 'MLS': 0.111}
+bootstrap CI: {'TS': [0.126, 0.352], 'AC': [0.131, 0.225], 'BI': [0.154, 0.316], 'HI': [0.033, 0.107], 'RTO': [0.058, 0.143], 'RPO': [0.046, 0.141], 'MLS': [0.052, 0.214]}
+P(rank1): {'TS': 0.473, 'AC': 0.0, 'BI': 0.48, 'HI': 0.0, 'RTO': 0.0, 'RPO': 0.0, 'MLS': 0.047}
+[individual expert values removed from the public version]
+

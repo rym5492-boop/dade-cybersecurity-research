@@ -1,0 +1,193 @@
+{
+ "stamp": "20261206_042621",
+ "package": "commit 773801f (local branch prep/point1-zenodo-dois, not published); package built 2026-12-06",
+ "environment": {
+  "python": "3.14.7",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "numpy": "2.5.3",
+  "pandas": "3.0.5",
+  "sklearn": "1.9.1",
+  "scipy": "1.18.1"
+ },
+ "datasets": {
+  "UNSW_NB15_training-set.csv": {
+   "size": 32117676,
+   "sha256": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6",
+   "matches_r23": "same content, other line endings",
+   "sha256_lf": "0ebd9eb06d53ae223fbe7948737985e851e00e9c20140508d653de4b1655fdd6"
+  },
+  "UNSW_NB15_testing-set.csv": {
+   "size": 15298467,
+   "sha256": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c",
+   "matches_r23": "same content, other line endings",
+   "sha256_lf": "7ec02e7e44d72bd265716b33fda0c7f2188b658e3a4ae1aa2c4b306134cd818c"
+  },
+  "cicids2017_cleaned.csv": null,
+  "balanced_7classes_500000_each.csv": null
+ },
+ "scripts": {
+  "r28_external_panel_intervals": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 316.5,
+     "sha256": "3edc5ab6da1096b4b5a2c4af165a3304baa8c7c97fb719bae6d17bb32dcc460f"
+    },
+    {
+     "exit": 0,
+     "seconds": 223.8,
+     "sha256": "3edc5ab6da1096b4b5a2c4af165a3304baa8c7c97fb719bae6d17bb32dcc460f"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "f7acb48e6428d32cd4ea9ec1b8178038e443f8a515a8147e9170eb9cfd632779"
+  },
+  "r29_h1_inference": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 6.2,
+     "sha256": "3bdacbe645b0abe7d86d6bd7cb876b2adcb667452589c3a36238f5c5bb7a27ed"
+    },
+    {
+     "exit": 0,
+     "seconds": 5.3,
+     "sha256": "3bdacbe645b0abe7d86d6bd7cb876b2adcb667452589c3a36238f5c5bb7a27ed"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "3aaa3ae6ca2e3b9633ca5a7ead1aebef8583f8e1e5662f7f8e2e1e27ff85f855"
+  },
+  "r30_alert_load_and_detector_part": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 2.3,
+     "sha256": "bbdd84fe57fd74cef0234bc5f33f41b0a02edfc533f3af98bad6b06ce97df090"
+    },
+    {
+     "exit": 0,
+     "seconds": 2.3,
+     "sha256": "bbdd84fe57fd74cef0234bc5f33f41b0a02edfc533f3af98bad6b06ce97df090"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "d42e475535a17b9ca9035fc70ade68219c5375e2a463294a60176d0e95ea408f"
+  },
+  "r31_scenario_mls_calibration": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 2.5,
+     "sha256": "d00639f2c14ef08fedbd0a9e3f3a21fa72a8869c51de2dd9c652d76bacc9aac7"
+    },
+    {
+     "exit": 0,
+     "seconds": 2.0,
+     "sha256": "d00639f2c14ef08fedbd0a9e3f3a21fa72a8869c51de2dd9c652d76bacc9aac7"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "d909a6eb62556177f71e51caa974a29ecf1da112f083b82731acc8279b3795c9"
+  },
+  "r32_criteria_and_weights_sensitivity": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 2.3,
+     "sha256": "a47aed0f944727526a6eb70dca9707e86f1f6ccc3abc327ee09da003137fb926"
+    },
+    {
+     "exit": 0,
+     "seconds": 2.1,
+     "sha256": "a47aed0f944727526a6eb70dca9707e86f1f6ccc3abc327ee09da003137fb926"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "b91225c69f146d1dc153037953ff22aa15e2f0e50e4db4520f4ec504b73edf90"
+  },
+  "r33_label_quality": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 64.8,
+     "sha256": "162f04bdc2cedcd3b121d0ca2335ae41b382b2f35bb24bfd9fc1f4f60d31ae72"
+    },
+    {
+     "exit": 0,
+     "seconds": 80.5,
+     "sha256": "162f04bdc2cedcd3b121d0ca2335ae41b382b2f35bb24bfd9fc1f4f60d31ae72"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "0b0a7258ed31fc7e1d9ac5d72507c394dcc8725334ae3a88e23e96c7cf3c5ad0"
+  },
+  "r34_alert_level_checks": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 51.2,
+     "sha256": "ca8f36e20ff817a99ab79f3d3deebd01cc881abd95dab4fb34bfe6fea57e6602"
+    },
+    {
+     "exit": 0,
+     "seconds": 19.1,
+     "sha256": "ca8f36e20ff817a99ab79f3d3deebd01cc881abd95dab4fb34bfe6fea57e6602"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "4b5559fcf449881067be31736a4b0f58d29ec516e7068079f8557cd39e4b6f51"
+  },
+  "r35_ciciot2023_family_holdout_report": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 2.2,
+     "sha256": "b743b265a40292c23affb7cbda48287b753a283811580f31401e2f2a5cb7374b"
+    },
+    {
+     "exit": 0,
+     "seconds": 2.1,
+     "sha256": "b743b265a40292c23affb7cbda48287b753a283811580f31401e2f2a5cb7374b"
+    }
+   ],
+   "comparison": "1 values differ",
+   "n_differences": 1,
+   "second_run_identical": "yes",
+   "stored_sha256": "7715805fd95f8b58a1e1cd077907355386d11947fe8a664af5d0166bc9bf94f1"
+  },
+  "r36_feedback_round_check": {
+   "runs": [
+    {
+     "exit": 0,
+     "seconds": 35.1,
+     "sha256": "b8996a23be893a151a5a5c15dc7196acc8a23bc3d54ba263adb284165175274b"
+    },
+    {
+     "exit": 0,
+     "seconds": 35.4,
+     "sha256": "b8996a23be893a151a5a5c15dc7196acc8a23bc3d54ba263adb284165175274b"
+    }
+   ],
+   "comparison": "identical values",
+   "n_differences": 0,
+   "second_run_identical": "yes",
+   "stored_sha256": "ea2a8f79457c0308e2a64f8ae7269e4cdb81f3be69b7a4929ce9d1a3583eaa1d"
+  }
+ },
+ "all_agree": false
+}

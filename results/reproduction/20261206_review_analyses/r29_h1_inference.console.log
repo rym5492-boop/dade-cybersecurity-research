@@ -1,0 +1,117 @@
+{
+ "point": {
+  "DADE_AHP": {
+   "quadratic_kappa": 0.7425,
+   "mean_cost": 0.6,
+   "high_recall": 0.7344
+  },
+  "B1_ML_only": {
+   "quadratic_kappa": 0.3178,
+   "mean_cost": 0.6083,
+   "high_recall": 0.8906
+  },
+  "B2_equal_weight": {
+   "quadratic_kappa": 0.7411,
+   "mean_cost": 0.5833,
+   "high_recall": 0.7344
+  },
+  "B3_BIA_only": {
+   "quadratic_kappa": 0.5455,
+   "mean_cost": 1.2833,
+   "high_recall": 0.4844
+  },
+  "B4_severity_x_impact": {
+   "quadratic_kappa": 0.6983,
+   "mean_cost": 0.7417,
+   "high_recall": 0.7656
+  },
+  "B5_ML_x_impact": {
+   "quadratic_kappa": 0.7114,
+   "mean_cost": 0.4167,
+   "high_recall": 0.9219
+  }
+ },
+ "H1": {
+  "scenario_cluster": {
+   "diff": 0.4247,
+   "ci95": [
+    0.1762,
+    0.6467
+   ],
+   "ci99_bonferroni_5": [
+    0.0996,
+    0.7194
+   ]
+  },
+  "two_way": {
+   "diff": 0.4247,
+   "ci95": [
+    0.0544,
+    0.804
+   ],
+   "ci99_bonferroni_5": [
+    -0.063,
+    0.9424
+   ]
+  }
+ },
+ "loo": {
+[individual expert values removed from the public version]
+[individual expert values removed from the public version]
+[individual expert values removed from the public version]
+[individual expert values removed from the public version]
+[individual expert values removed from the public version]
+[individual expert values removed from the public version]
+ },
+ "A3": {
+  "B1_ML_only": {
+   "cutoffs_high_low": [
+    0.71,
+    0.52
+   ],
+   "quadratic_kappa": 0.4884,
+   "mean_cost": 0.85,
+   "levels_output": {
+    "Low": 24,
+    "Medium": 24,
+    "High": 72
+   }
+  },
+  "DADE_AHP": {
+   "cutoffs_high_low": [
+    0.48,
+    0.32
+   ],
+   "quadratic_kappa": 0.797,
+   "mean_cost": 0.3167,
+   "levels_output": {
+    "Low": 21,
+    "Medium": 22,
+    "High": 77
+   }
+  },
+  "fixed_cutoffs_0.66_0.33": {
+   "B1_ML_only": {
+    "quadratic_kappa": 0.3178,
+    "mean_cost": 0.6083,
+    "high_recall": 0.8906
+   },
+   "DADE_AHP": {
+    "quadratic_kappa": 0.7425,
+    "mean_cost": 0.6,
+    "high_recall": 0.7344
+   }
+  },
+  "lowest_MLS_shown": 0.338,
+  "B1_levels_with_fixed_cutoffs": {
+   "Low": 0,
+   "Medium": 32,
+   "High": 88
+  },
+  "expert_label_counts": {
+   "Low": 21,
+   "Medium": 35,
+   "High": 64
+  }
+ }
+}

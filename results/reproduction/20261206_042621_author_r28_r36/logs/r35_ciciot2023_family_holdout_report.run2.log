@@ -1,0 +1,59 @@
+{
+ "source": "results\\ciciot2023_family_holdout_results.json",
+ "held_out_families": [
+  "BruteForce",
+  "DDoS",
+  "Spoofing"
+ ],
+ "seen_families": [
+  "DoS",
+  "Mirai",
+  "Recon",
+  "Web"
+ ],
+ "check": {
+  "seen_family_test": {
+   "recomputed": {
+    "n": 80000,
+    "accuracy": 0.9734,
+    "recall": 0.9777,
+    "precision": 0.9859,
+    "false_positive_rate": 0.0385
+   },
+   "stored": {
+    "accuracy": 0.9734,
+    "recall": 0.9777,
+    "precision": 0.9859,
+    "false_positive_rate": 0.0385
+   },
+   "consistent": true,
+   "roc_auc_stored": 0.9969
+  },
+  "unseen_family_test": {
+   "recomputed": {
+    "n": 1393151,
+    "accuracy": 0.8241,
+    "recall": 0.77,
+    "precision": 0.9806,
+    "false_positive_rate": 0.0387
+   },
+   "stored": {
+    "accuracy": 0.8241,
+    "recall": 0.77,
+    "precision": 0.9806,
+    "false_positive_rate": 0.0387
+   },
+   "consistent": true,
+   "roc_auc_stored": 0.9476
+  }
+ },
+ "caveats": [
+  "One random draw of three unseen families; DDoS was unseen while DoS, a close family, was seen.",
+  "CICIoT2023 records are packet windows, not flows; the sample is a third-party balanced sample.",
+  "Default threshold 0.5, not one chosen on validation data; no repeated draws.",
+  "Produced by the earlier analysis scripts (src/01_predictive_layer), not re-run in the revision."
+ ],
+ "notes": [
+  "Reported after the academic review of December 2026 because the thesis had omitted it."
+ ]
+}

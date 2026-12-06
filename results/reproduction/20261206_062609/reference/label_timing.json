@@ -1,0 +1,13 @@
+{
+  "source": "data/label_submission_times.csv (form-service submission times, UTC); times removed on 6 December 2026 (docs/REDACTION.md)",
+  "experts": {},
+  "feedback_round": {
+    "n_experts": 5,
+    "min_minutes": 3.58,
+    "max_minutes": 40.97,
+    "range_in_whole_minutes": [
+      4,
+      41
+    ]
+  }
+}

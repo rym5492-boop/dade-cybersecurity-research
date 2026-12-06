@@ -1,0 +1,7 @@
+Saved results\revision\r13_external_panel.json
+{'alpha': np.float64(0.4879), 'ci95': [0.2606, 0.6668]} {'strict_majority': 21, 'tie->higher': 7, 'plurality_2-1-1': 2} {'Low': 3, 'Medium': 10, 'High': 17}
+2-1-1: ['C04', 'C06']
+2-2: ['A03', 'A05', 'B02', 'B03', 'B04', 'C02', 'C08']
+unanimous: 12
+[individual expert values removed from the public version]
+
